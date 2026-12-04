@@ -15,11 +15,12 @@ Deterministic ops (``BandpassNotch``, ``WindowZScore``) must appear in the
 train, val and test pipelines alike.
 """
 
+import math
 from dataclasses import dataclass
 
 import torch
-import torch.nn.functional as F
 import torchaudio.functional as taF
+from scipy import signal
 
 
 # ---------------------------------------------------------------------------
@@ -66,43 +67,43 @@ class RandomChannelGain:
         if self.std <= 0:
             return tensor
         # One gain per non-time element, shared across time.
-        gain = 1.0 + torch.randn(tensor.shape[1:], dtype=tensor.dtype) * self.std
-        return tensor * gain.unsqueeze(0)
+        gain = tensor.new_empty(tensor.shape[1:]).normal_(1.0, self.std)
+        return tensor * gain
 
 
 @dataclass
 class LengthPreservingTimeWarp:
-    """Stretches or compresses the signal in time by a random factor in
-    ``[1 - max_rate, 1 + max_rate]`` (linear interpolation), then crops or
-    zero-pads at the end so the output length equals the input length.
-    Simulates variation in typing speed.
+    """Varies typing speed within a window while preserving its endpoints.
+
+    The source positions follow a piecewise-linear mapping. One half of the
+    window is sped up and the other is slowed down by the same amount, so
+    both ends stay fixed and no region is cropped or padded.
 
     Args:
-        max_rate (float): Maximum relative stretch, e.g. 0.1 for +-10%.
+        max_rate (float): Maximum relative change in sampling rate.
             ``0`` disables the transform. (default: 0.0)
     """
 
     max_rate: float = 0.0
 
     def __post_init__(self) -> None:
-        assert 0.0 <= self.max_rate < 1.0
+        if not 0.0 <= self.max_rate < 1.0:
+            raise ValueError("max_rate must be at least 0 and below 1")
 
     def __call__(self, tensor: torch.Tensor) -> torch.Tensor:
-        if self.max_rate <= 0:
+        length = tensor.shape[0]
+        if self.max_rate == 0 or length <= 2:
             return tensor
-        T = tensor.shape[0]
-        factor = 1.0 + (torch.rand(1).item() * 2 - 1) * self.max_rate
-        new_T = max(int(round(T * factor)), 2)
 
-        x = tensor.reshape(T, -1).T.unsqueeze(0)  # (1, features, T)
-        x = F.interpolate(x, size=new_T, mode="linear", align_corners=False)
-        x = x.squeeze(0).T  # (new_T, features)
-
-        if new_T >= T:
-            x = x[:T]
-        else:
-            x = F.pad(x, (0, 0, 0, T - new_T))
-        return x.reshape(tensor.shape)
+        rate = (torch.rand((), device=tensor.device) * 2 - 1) * self.max_rate
+        positions = torch.arange(length, dtype=torch.float32, device=tensor.device)
+        distance_to_edge = torch.minimum(positions, length - 1 - positions)
+        source = positions + rate * distance_to_edge
+        left = source.long()
+        right = (left + 1).clamp(max=length - 1)
+        weight = (source - left).to(dtype=tensor.dtype)
+        weight = weight.reshape((length,) + (1,) * (tensor.ndim - 1))
+        return torch.lerp(tensor[left], tensor[right], weight)
 
 
 # ---------------------------------------------------------------------------
@@ -133,22 +134,38 @@ class BandpassNotch:
     fs: float = 2000.0
 
     def __post_init__(self) -> None:
-        if self.high_hz is not None:
-            assert self.high_hz < self.fs / 2, "high_hz must be below Nyquist"
+        if not math.isfinite(self.fs) or self.fs <= 0:
+            raise ValueError("fs must be finite and positive")
+        for name in ("low_hz", "high_hz", "notch_hz"):
+            cutoff = getattr(self, name)
+            if cutoff is not None and not 0 < cutoff < self.fs / 2:
+                raise ValueError(f"{name} must be positive and below Nyquist")
         if self.low_hz is not None and self.high_hz is not None:
-            assert self.low_hz < self.high_hz
+            if self.low_hz >= self.high_hz:
+                raise ValueError("low_hz must be below high_hz")
+        if self.notch_hz is not None and (
+            not math.isfinite(self.notch_q) or self.notch_q <= 0
+        ):
+            raise ValueError("notch_q must be finite and positive")
+
+        stages = []
+        if self.low_hz is not None:
+            stages.append(signal.butter(2, self.low_hz, btype="highpass", fs=self.fs))
+        if self.high_hz is not None:
+            stages.append(signal.butter(2, self.high_hz, btype="lowpass", fs=self.fs))
+        if self.notch_hz is not None:
+            stages.append(signal.iirnotch(self.notch_hz, self.notch_q, fs=self.fs))
+        self._coefficients = [
+            (torch.from_numpy(a), torch.from_numpy(b)) for b, a in stages
+        ]
 
     def __call__(self, tensor: torch.Tensor) -> torch.Tensor:
-        if self.low_hz is None and self.high_hz is None and self.notch_hz is None:
+        if not self._coefficients:
             return tensor
         x = tensor.movedim(0, -1)  # (..., T)
-        sr = int(self.fs)
-        if self.low_hz is not None:
-            x = taF.highpass_biquad(x, sr, self.low_hz)
-        if self.high_hz is not None:
-            x = taF.lowpass_biquad(x, sr, self.high_hz)
-        if self.notch_hz is not None:
-            x = taF.bandreject_biquad(x, sr, self.notch_hz, Q=self.notch_q)
+        for a, b in self._coefficients:
+            # Raw EMG can exceed the normalized audio range [-1, 1].
+            x = taF.lfilter(x, a.to(x), b.to(x), clamp=False)
         return x.movedim(-1, 0)
 
 
@@ -170,5 +187,5 @@ class WindowZScore:
         if not self.enabled:
             return tensor
         mean = tensor.mean(dim=0, keepdim=True)
-        std = tensor.std(dim=0, keepdim=True)
+        std = tensor.std(dim=0, keepdim=True, correction=0)
         return (tensor - mean) / (std + self.eps)

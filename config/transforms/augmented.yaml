@@ -33,7 +33,7 @@ gain:
 
 time_warp:
   _target_: emg2qwerty.preprocessing.LengthPreservingTimeWarp
-  max_rate: 0.0     # e.g. 0.1 for +-10%
+  max_rate: 0.0     # e.g. 0.1 for up to 10% local speed variation
 
 # --- Existing baseline augmentations / features (unchanged values) ---
 band_rotation:
