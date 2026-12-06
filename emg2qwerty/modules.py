@@ -278,3 +278,52 @@ class TDSConvEncoder(nn.Module):
 
     def forward(self, inputs: torch.Tensor) -> torch.Tensor:
         return self.tds_conv_blocks(inputs)  # (T, N, num_features)
+class CNNBiGRUEncoder(nn.Module):
+    """A hybrid CNN + BiGRU temporal encoder for inputs of shape
+    (T, N, num_features). Uses TDSConv2dBlocks for local temporal feature
+    extraction without striding, followed by a Bidirectional GRU for
+    long-range sequential modeling.
+    """
+
+    def __init__(
+        self,
+        num_features: int,
+        cnn_block_channels: Sequence[int] = (24, 24),
+        kernel_width: int = 32,
+        rnn_hidden_size: int = 384,
+        rnn_layers: int = 2,
+        dropout: float = 0.2,
+    ) -> None:
+        super().__init__()
+
+        cnn_blocks: list[nn.Module] = []
+        for channels in cnn_block_channels:
+            assert (
+                num_features % channels == 0
+            ), "cnn_block_channels must evenly divide num_features"
+            cnn_blocks.extend(
+                [
+                    TDSConv2dBlock(channels, num_features // channels, kernel_width),
+                    TDSFullyConnectedBlock(num_features),
+                ]
+            )
+        self.cnn = nn.Sequential(*cnn_blocks) if cnn_blocks else nn.Identity()
+
+        self.bigru = nn.GRU(
+            input_size=num_features,
+            hidden_size=rnn_hidden_size,
+            num_layers=rnn_layers,
+            bidirectional=True,
+            batch_first=False,  # Inputs are (T, N, C)
+            dropout=dropout if rnn_layers > 1 else 0.0,
+        )
+        self.proj = nn.Linear(rnn_hidden_size * 2, num_features)
+        self.dropout = nn.Dropout(dropout)
+        self.layer_norm = nn.LayerNorm(num_features)
+
+    def forward(self, inputs: torch.Tensor) -> torch.Tensor:
+        # inputs: (T, N, num_features)
+        x = self.cnn(inputs)  # (T', N, num_features)
+        rnn_out, _ = self.bigru(x)  # (T', N, rnn_hidden_size * 2)
+        out = self.proj(self.dropout(rnn_out))  # (T', N, num_features)
+        return self.layer_norm(x + out)  # Residual connection + LayerNorm
