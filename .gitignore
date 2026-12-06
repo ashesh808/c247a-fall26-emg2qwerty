@@ -16,6 +16,7 @@ __pycache__/
 .condaenv
 .env
 .venv
+myvenv/
 env/
 venv/
 ENV/
