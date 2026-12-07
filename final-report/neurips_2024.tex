@@ -34,9 +34,9 @@
   rate (CER). The time-depth separable (TDS) and bidirectional LSTM
   (BiLSTM) baselines reach 22.35\%/23.45\% and 30.22\%/30.26\%,
   respectively. Gaussian noise reduces CNN--BiGRU validation CER to
-  18.52\%, with 19.84\% test CER. All six added augmentation and filtering
-  settings raise validation CER for TDS and BiLSTM. With eight sessions,
-  test CER is 61.75\% for TDS and 99.50\% for BiLSTM.
+  18.52\%, with 19.84\% test CER. Low-pass filtering improves CNN--BiGRU
+  validation CER with little change on test. With eight training sessions,
+  test CER is 26.63\% for CNN--BiGRU, 61.75\% for TDS, and 99.50\% for BiLSTM.
 \end{abstract}
 
 % Course limit: 7 pages, excluding the contribution statement, AI usage statement,
@@ -60,9 +60,9 @@ whether additional perturbations that target amplitude drift, sensor noise,
 and typing-speed variation, and filtering before the spectrogram, further
 reduce CER on a held-out session.
 
-We also ask how much training data TDS and BiLSTM need. For each model we
-vary the number of training sessions while keeping the encoder, CTC
-objective, decoder, and held-out sessions fixed.
+We also ask how much training data each model needs. We vary the number of
+training sessions while keeping the encoder, CTC objective, decoder, and
+held-out sessions fixed for each model.
 
 \begin{itemize}
   \item \textbf{Architecture comparison.} CNN--BiGRU has the lowest
@@ -70,10 +70,10 @@ objective, decoder, and held-out sessions fixed.
   \item \textbf{Raw-signal augmentation.} Gaussian noise leads by validation
     CER among the added settings for CNN--BiGRU and BiLSTM. Channel gain
     jitter leads for TDS.
-  \item \textbf{Deterministic preprocessing.} A 450\,Hz low-pass filter alone
-    gives lower CER than the same filter combined with a 60\,Hz notch.
-  \item \textbf{Training data efficiency.} TDS and BiLSTM improve with more
-    training sessions, with the largest gains from eight to sixteen.
+  \item \textbf{Deterministic preprocessing.} Adding a 60\,Hz notch to the
+    450\,Hz low-pass filter raises CER for all three models.
+  \item \textbf{Training data efficiency.} CNN--BiGRU has the lowest CER
+    with eight sessions, and all three models improve with sixteen.
 \end{itemize}
 
 \section{Methods}
@@ -117,15 +117,15 @@ noise, or a length-preserving time warp with local rate changes up to 5\%.
 The two preprocessing settings apply a 450\,Hz low-pass filter, either
 alone or with a 60\,Hz notch filter of quality factor $Q=30$. Filtering is
 applied before the spectrogram in all three splits. We test augmentation
-for all three models and filtering for TDS and BiLSTM. Each setting retains
-the stock training augmentations.
+and filtering for all three models. Each setting retains the stock
+training augmentations.
 
 \subsection{Training Data Efficiency}
-We train TDS and BiLSTM with the stock pipeline on nested subsets of 2, 4,
-and 8 sessions and use each model's 16-session baseline as its full-data
-reference. Fractions refer to counts of recording sessions. All runs share
-the held-out sessions, batch size, seed, and 40-epoch schedule. Smaller
-subsets supply fewer optimizer updates per epoch.
+We train all three models with the stock pipeline on nested subsets of 2,
+4, and 8 sessions and use each model's 16-session baseline as its reference.
+Fractions refer to counts of recording sessions. All runs share the
+held-out sessions, batch size, seed, and 40-epoch schedule. Smaller subsets
+supply fewer optimizer updates per epoch.
 
 \section{Results}
 
@@ -168,12 +168,16 @@ Gain jitter comes closest for TDS, raising validation CER by 0.84 points.
 Gaussian noise raises BiLSTM validation CER by 0.29 points and lowers
 its test CER by 0.78 points.
 
+Low-pass filtering lowers CNN--BiGRU validation CER by 1.40 points to
+20.03\%, with test CER nearly unchanged at 22.04\%. Adding the notch to
+the low-pass filter raises CNN--BiGRU CER by 1.26 points on validation
+and 1.10 on test.
+
 \begin{table}[htbp]
   \centering
   \caption{Character error rate (\%) for the stock pipeline and six
     interventions. Each test score uses its run's validation-selected
-    checkpoint. Bold marks the lowest CER per model and split. Dashes
-    indicate unavailable CNN--BiGRU filtering results.}
+    checkpoint. Bold marks the lowest CER per model and split.}
   \label{tab:interventions}
   \begin{tabular}{@{}lrrrrrr@{}}
     \toprule
@@ -191,8 +195,8 @@ its test CER by 0.78 points.
     Time warping          & 26.94 & 25.89 & 34.49 & 31.25 & 22.06 & 22.04 \\
     \addlinespace
     \multicolumn{7}{@{}l}{\textit{Preprocessing on all splits}} \\
-    450\,Hz low-pass                  & 23.39 & 26.24 & 53.32 & 52.30 & --- & --- \\
-    450\,Hz low-pass + 60\,Hz notch   & 23.95 & 26.63 & 56.54 & 56.49 & --- & --- \\
+    450\,Hz low-pass                  & 23.39 & 26.24 & 53.32 & 52.30 & 20.03 & 22.04 \\
+    450\,Hz low-pass + 60\,Hz notch   & 23.95 & 26.63 & 56.54 & 56.49 & 21.29 & 23.15 \\
     \bottomrule
   \end{tabular}
 \end{table}
@@ -210,47 +214,45 @@ and 35, respectively, counting from one.
   \textbf{CNN--BiGRU}\par
   \includegraphics[width=0.9\linewidth,trim={0 0 0 17pt},clip]{figures/cnn_bigru_cer_learning_curves.png}
   \caption{Training and validation CER across 40 epochs, shown on a
-    logarithmic scale. Validation markers identify the selected checkpoints.
-    The CNN--BiGRU row covers the baseline and four augmentation runs.}
+    logarithmic scale. Validation markers identify the selected checkpoints.}
   \label{fig:learning-curves}
 \end{figure}
 \FloatBarrier
 
 \subsection{Training Data Efficiency}
-With two or four training sessions the BiLSTM reports 100.00\% CER on both
-held-out splits, and with eight it reports 99.73\% validation and 99.50\%
-test CER. The largest decrease for both models occurs from 8 to 16
-sessions (Table~\ref{tab:data-efficiency}, Figure~\ref{fig:data-efficiency}).
-Test CER falls by 69.25 percentage points for BiLSTM and 38.30 for TDS.
+All models have test CER above 99\% with two training sessions
+(Table~\ref{tab:data-efficiency}, Figure~\ref{fig:data-efficiency}).
+CNN--BiGRU test CER drops by 39.68 percentage points from four to eight
+sessions, reaching 26.63\%. Its test CER falls another 4.56 points with
+sixteen sessions. Over the same eight-to-sixteen interval, TDS and BiLSTM
+improve by 38.30 and 69.25 points, respectively.
 
 \begin{table}[htbp]
   \centering
   \caption{Data efficiency under a fixed 40-epoch schedule. Optimizer update
-    counts are the same for both models at each training fraction.
+    counts are the same for all three models at each training fraction.
     Character error rates (\%) are from the validation-selected checkpoints.}
   \label{tab:data-efficiency}
-  \begin{tabular}{@{}rrrrrrr@{}}
+  \begin{tabular}{@{}rrrrrrrrr@{}}
     \toprule
-    & & & \multicolumn{2}{c}{TDS} & \multicolumn{2}{c}{BiLSTM} \\
-    \cmidrule(lr){4-5} \cmidrule(l){6-7}
-    Sessions & Share (\%) & Updates & Val. & Test & Val. & Test \\
+    & & & \multicolumn{2}{c}{TDS} & \multicolumn{2}{c}{BiLSTM}
+    & \multicolumn{2}{c}{CNN--BiGRU} \\
+    \cmidrule(lr){4-5} \cmidrule(lr){6-7} \cmidrule(l){8-9}
+    Sessions & Share (\%) & Updates & Val. & Test & Val. & Test & Val. & Test \\
     \midrule
-     2 &  12.5 &   720 & 100.00 & 100.00 & 100.00 & 100.00 \\
-     4 &  25.0 & 1,280 &  91.80 &  90.45 & 100.00 & 100.00 \\
-     8 &  50.0 & 2,480 &  64.95 &  61.75 &  99.73 &  99.50 \\
-    16 & 100.0 & 4,800 &  22.35 &  23.45 &  30.22 &  30.26 \\
+     2 &  12.5 &   720 & 100.00 & 100.00 & 100.00 & 100.00 & 99.96 & 99.22 \\
+     4 &  25.0 & 1,280 &  91.80 &  90.45 & 100.00 & 100.00 & 72.84 & 66.31 \\
+     8 &  50.0 & 2,480 &  64.95 &  61.75 &  99.73 &  99.50 & 28.42 & 26.63 \\
+    16 & 100.0 & 4,800 &  22.35 &  23.45 &  30.22 &  30.26 & 21.42 & 22.07 \\
     \bottomrule
   \end{tabular}
 \end{table}
 
 \begin{figure}[htbp]
   \centering
-  \textbf{TDS}\par
-  \includegraphics[width=0.85\linewidth]{figures/tds_cer_vs_training_sessions.png}\par\medskip
-  \textbf{BiLSTM}\par
-  \includegraphics[width=0.85\linewidth,trim={0 0 0 17pt},clip]{figures/bilstm_cer_vs_training_sessions.png}
-  \caption{Validation and test CER by training session count for TDS and
-    BiLSTM with the stock pipeline.}
+  \includegraphics[width=\linewidth]{figures/cer_vs_training_sessions_by_model.png}
+  \caption{Validation and test CER by training session count for the three
+    stock models. All runs use 40 epochs.}
   \label{fig:data-efficiency}
 \end{figure}
 \clearpage
@@ -263,19 +265,20 @@ The matched 30\,dB noise runs suggest that the effect of a fixed
 augmentation can vary with the encoder.
 
 The 450\,Hz low-pass filter raises test CER by 22.04 percentage points for
-BiLSTM and 2.79 for TDS. Adding the 60\,Hz notch raises test CER further
-for both architectures. The cutoff may remove useful signal along with
-noise. These experiments cover one participant, one training seed, and a
-single strength for each transform.
+BiLSTM and 2.79 for TDS, while CNN--BiGRU's test CER changes by only
+0.02 points. The cutoff may remove useful signal along with noise.
+Adding the notch raises test CER relative to low-pass alone for all three
+models. These experiments cover one participant, one training seed, and
+a single strength for each transform.
 
 The data-efficiency results measure the effect of training on fewer
 recording sessions for the same number of epochs. Between eight and
 sixteen sessions, epoch-40 training CER drops from 66.21\% to 21.93\% for
-TDS and from 98.97\% to 34.40\% for BiLSTM. Eight-session runs receive
-roughly half the updates of full-data runs. Session diversity and the
-optimization budget vary together, and each fraction uses a single
-selection of sessions. Equal-update runs and additional subsets would
-help isolate these effects.
+TDS, from 98.97\% to 34.40\% for BiLSTM, and from 28.11\% to 20.78\% for
+CNN--BiGRU. Eight-session runs receive roughly half the updates of
+full-data runs. Session diversity and the optimization budget vary
+together, and each fraction uses a single selection of sessions.
+Equal-update runs and additional subsets would help isolate these effects.
 
 \section*{Contribution Statement}
 % TODO: Describe each member's contributions to implementation, experiments,

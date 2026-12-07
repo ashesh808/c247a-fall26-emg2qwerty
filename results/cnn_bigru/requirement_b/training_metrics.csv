@@ -2479,3 +2479,995 @@ phase1/cnn_bigru_ctc/runs/E4_time_warp,E4 Time warp,phase1,val/loss,4439,37,0.73
 phase1/cnn_bigru_ctc/runs/E4_time_warp,E4 Time warp,phase1,val/loss,4559,38,0.7161151170730591,unitless
 phase1/cnn_bigru_ctc/runs/E4_time_warp,E4 Time warp,phase1,val/loss,4679,39,0.7219520211219788,unitless
 phase1/cnn_bigru_ctc/runs/E4_time_warp,E4 Time warp,phase1,val/loss,4799,40,0.7077547311782837,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,lr-Adam,0,,9.99999993922529e-09,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,lr-Adam,120,,0.00011112000356661156,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,lr-Adam,240,,0.000222229995415546,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,lr-Adam,360,,0.00033333999454043806,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,lr-Adam,480,,0.00044445000821724534,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,lr-Adam,600,,0.0005555599927902222,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,lr-Adam,720,,0.000666669977363199,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,lr-Adam,840,,0.0007777800201438367,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,lr-Adam,960,,0.0008888900047168136,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,lr-Adam,1080,,0.0010000000474974513,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,lr-Adam,1200,,0.0010000000474974513,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,lr-Adam,1320,,0.0009972637053579092,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,lr-Adam,1440,,0.0009890847140923142,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,lr-Adam,1560,,0.0009755527134984732,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,lr-Adam,1680,,0.0009568159584887326,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,lr-Adam,1800,,0.0009330796892754734,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,lr-Adam,1920,,0.0009046039776876569,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,lr-Adam,2040,,0.0008717008167877793,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,lr-Adam,2160,,0.0008347307448275387,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,lr-Adam,2280,,0.0007940987125039101,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,lr-Adam,2400,,0.0007502500084228814,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,lr-Adam,2520,,0.0007036649622023106,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,lr-Adam,2640,,0.0006548539968207479,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,lr-Adam,2760,,0.0006043518660590053,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,lr-Adam,2880,,0.0005527119501493871,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,lr-Adam,3000,,0.0005005000275559723,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,lr-Adam,3120,,0.00044828804675489664,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,lr-Adam,3240,,0.00039664810174144804,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,lr-Adam,3360,,0.0003461460000835359,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,lr-Adam,3480,,0.0002973350347019732,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,lr-Adam,3600,,0.0002507499884814024,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,lr-Adam,3720,,0.00020690126984845847,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,lr-Adam,3840,,0.00016626926662866026,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,lr-Adam,3960,,0.0001292991655645892,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,lr-Adam,4080,,9.639601194066927e-05,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,lr-Adam,4200,,6.79203076288104e-05,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,lr-Adam,4320,,4.41840456915088e-05,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,lr-Adam,4440,,2.544727067288477e-05,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,lr-Adam,4560,,1.1915273717022501e-05,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,lr-Adam,4680,,3.736313374247402e-06,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/CER,119,1,939.3182983398438,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/CER,239,2,107.49325561523438,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/CER,359,3,100.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/CER,479,4,100.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/CER,599,5,100.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/CER,719,6,100.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/CER,839,7,100.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/CER,959,8,99.99862670898438,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/CER,1079,9,99.98900604248047,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/CER,1199,10,99.89672088623047,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/CER,1319,11,99.55623626708984,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/CER,1439,12,98.81493377685547,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/CER,1559,13,94.54158020019531,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/CER,1679,14,87.0280532836914,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/CER,1799,15,80.7266845703125,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/CER,1919,16,68.8274917602539,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/CER,2039,17,52.79020309448242,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/CER,2159,18,46.62752151489258,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/CER,2279,19,42.22678756713867,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/CER,2399,20,39.190486907958984,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/CER,2519,21,36.949459075927734,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/CER,2639,22,34.367164611816406,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/CER,2759,23,33.84237289428711,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/CER,2879,24,32.030067443847656,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/CER,2999,25,31.87250518798828,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/CER,3119,26,29.547834396362305,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/CER,3239,27,28.32951545715332,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/CER,3359,28,27.323381423950195,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/CER,3479,29,26.170259475708008,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/CER,3599,30,24.9508056640625,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/CER,3719,31,23.837112426757812,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/CER,3839,32,22.634841918945312,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/CER,3959,33,22.32796859741211,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/CER,4079,34,21.3112735748291,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/CER,4199,35,20.595050811767578,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/CER,4319,36,19.925065994262695,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/CER,4439,37,19.641189575195312,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/CER,4559,38,19.17542266845703,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/CER,4679,39,18.846529006958008,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/CER,4799,40,18.97562599182129,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/DER,119,1,851.908935546875,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/DER,239,2,7.9433465003967285,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/DER,359,3,0.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/DER,479,4,0.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/DER,599,5,0.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/DER,719,6,0.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/DER,839,7,0.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/DER,959,8,0.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/DER,1079,9,0.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/DER,1199,10,0.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/DER,1319,11,0.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/DER,1439,12,0.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/DER,1559,13,0.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/DER,1679,14,0.0013744381722062826,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/DER,1799,15,0.012414820492267609,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/DER,1919,16,0.10859106481075287,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/DER,2039,17,0.8243308067321777,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/DER,2159,18,1.409496545791626,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/DER,2279,19,1.7837450504302979,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/DER,2399,20,1.9949474334716797,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/DER,2519,21,2.07002854347229,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/DER,2639,22,2.1742124557495117,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/DER,2759,23,2.2700743675231934,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/DER,2879,24,2.384355306625366,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/DER,2999,25,2.245628595352173,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/DER,3119,26,2.2429184913635254,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/DER,3239,27,2.288222074508667,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/DER,3359,28,2.3195981979370117,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/DER,3479,29,2.2591938972473145,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/DER,3599,30,2.053088665008545,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/DER,3719,31,2.2223141193389893,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/DER,3839,32,2.062337636947632,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/DER,3959,33,2.143418788909912,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/DER,4079,34,2.0516977310180664,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/DER,4199,35,2.0662639141082764,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/DER,4319,36,2.0152347087860107,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/DER,4439,37,2.0397517681121826,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/DER,4559,38,2.027017831802368,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/DER,4679,39,2.002992868423462,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/DER,4799,40,1.928462028503418,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/IER,119,1,0.035835377871990204,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/IER,239,2,98.00005340576172,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/IER,359,3,100.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/IER,479,4,100.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/IER,599,5,100.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/IER,719,6,100.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/IER,839,7,100.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/IER,959,8,99.99862670898438,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/IER,1079,9,99.98900604248047,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/IER,1199,10,99.87744140625,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/IER,1319,11,99.50265502929688,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/IER,1439,12,98.7377700805664,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/IER,1559,13,94.17869567871094,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/IER,1679,14,85.8749008178711,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/IER,1799,15,77.95679473876953,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/IER,1919,16,59.87491226196289,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/IER,2039,17,31.647974014282227,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/IER,2159,18,22.28654670715332,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/IER,2279,19,17.62792205810547,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/IER,2399,20,14.62778377532959,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/IER,2519,21,13.515745162963867,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/IER,2639,22,11.612334251403809,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/IER,2759,23,11.266599655151367,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/IER,2879,24,10.260286331176758,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/IER,2999,25,10.625085830688477,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/IER,3119,26,9.361567497253418,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/IER,3239,27,8.696072578430176,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/IER,3359,28,8.264429092407227,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/IER,3479,29,7.53570032119751,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/IER,3599,30,7.324792385101318,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/IER,3719,31,6.977321624755859,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/IER,3839,32,6.521111488342285,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/IER,3959,33,6.408187389373779,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/IER,4079,34,5.969574928283691,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/IER,4199,35,5.808435916900635,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/IER,4319,36,5.69307279586792,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/IER,4439,37,5.468621253967285,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/IER,4559,38,5.433839797973633,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/IER,4679,39,5.1427083015441895,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/IER,4799,40,5.314995765686035,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/SER,119,1,87.37354278564453,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/SER,239,2,1.549854040145874,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/SER,359,3,0.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/SER,479,4,0.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/SER,599,5,0.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/SER,719,6,0.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/SER,839,7,0.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/SER,959,8,0.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/SER,1079,9,0.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/SER,1199,10,0.019279232248663902,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/SER,1319,11,0.05358099564909935,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/SER,1439,12,0.07716687023639679,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/SER,1559,13,0.36288660764694214,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/SER,1679,14,1.1517791748046875,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/SER,1799,15,2.757469654083252,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/SER,1919,16,8.843986511230469,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/SER,2039,17,20.31789779663086,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/SER,2159,18,22.93147850036621,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/SER,2279,19,22.81511878967285,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/SER,2399,20,22.56775665283203,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/SER,2519,21,21.363685607910156,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/SER,2639,22,20.580615997314453,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/SER,2759,23,20.30569839477539,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/SER,2879,24,19.385427474975586,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/SER,2999,25,19.001789093017578,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/SER,3119,26,17.943347930908203,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/SER,3239,27,17.3452205657959,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/SER,3359,28,16.739355087280273,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/SER,3479,29,16.3753662109375,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/SER,3599,30,15.572924613952637,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/SER,3719,31,14.637476921081543,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/SER,3839,32,14.051393508911133,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/SER,3959,33,13.776361465454102,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/SER,4079,34,13.289999961853027,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/SER,4199,35,12.720351219177246,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/SER,4319,36,12.216758728027344,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/SER,4439,37,12.132817268371582,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/SER,4559,38,11.71456527709961,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/SER,4679,39,11.700827598571777,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/SER,4799,40,11.73216724395752,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,49,1,111.61180877685547,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,99,1,122.49565124511719,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,149,2,5.904965400695801,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,199,2,3.54006290435791,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,249,3,3.7028799057006836,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,299,3,3.5617096424102783,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,349,3,3.2644693851470947,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,399,4,3.28102445602417,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,449,4,3.283334255218506,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,499,5,3.2463908195495605,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,549,5,3.1664459705352783,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,599,5,3.108100175857544,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,649,6,3.298635959625244,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,699,6,3.0790133476257324,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,749,7,3.131058692932129,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,799,7,3.4777045249938965,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,849,8,3.096461296081543,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,899,8,3.1504263877868652,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,949,8,2.8981375694274902,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,999,9,3.1015396118164062,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,1049,9,2.998054265975952,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,1099,10,2.870100498199463,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,1149,10,2.9598841667175293,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,1199,10,2.8385894298553467,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,1249,11,2.9091224670410156,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,1299,11,2.830233097076416,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,1349,12,2.6110432147979736,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,1399,12,2.5750534534454346,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,1449,13,2.300154209136963,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,1499,13,2.3649396896362305,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,1549,13,2.4002904891967773,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,1599,14,2.2170979976654053,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,1649,14,2.062542200088501,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,1699,15,1.980319619178772,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,1749,15,1.9243193864822388,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,1799,15,1.8630907535552979,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,1849,16,1.8353440761566162,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,1899,16,1.8191423416137695,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,1949,17,1.545842170715332,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,1999,17,1.547590732574463,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,2049,18,1.40977144241333,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,2099,18,1.390978455543518,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,2149,18,1.5273925065994263,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,2199,19,1.3591678142547607,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,2249,19,1.2590200901031494,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,2299,20,1.2640442848205566,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,2349,20,1.200553297996521,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,2399,20,1.2200614213943481,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,2449,21,1.0829812288284302,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,2499,21,1.1903831958770752,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,2549,22,0.9892824292182922,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,2599,22,0.9816546440124512,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,2649,23,1.020209550857544,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,2699,23,1.1120326519012451,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,2749,23,1.0349522829055786,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,2799,24,1.0827856063842773,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,2849,24,1.0150198936462402,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,2899,25,1.0396486520767212,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,2949,25,0.9239712953567505,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,2999,25,1.0313191413879395,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,3049,26,1.0204577445983887,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,3099,26,0.9505714178085327,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,3149,27,0.9543454051017761,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,3199,27,0.958728551864624,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,3249,28,0.8399502038955688,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,3299,28,0.7834290266036987,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,3349,28,1.0160951614379883,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,3399,29,0.8886570930480957,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,3449,29,0.7661570906639099,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,3499,30,0.5888930559158325,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,3549,30,0.7891697883605957,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,3599,30,0.6338884830474854,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,3649,31,0.7504226565361023,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,3699,31,0.7355796098709106,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,3749,32,0.7659872770309448,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,3799,32,0.7226564884185791,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,3849,33,0.728799045085907,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,3899,33,0.6848865747451782,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,3949,33,0.6075403094291687,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,3999,34,0.6133447289466858,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,4049,34,0.6066144704818726,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,4099,35,0.6478874683380127,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,4149,35,0.6832616329193115,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,4199,35,0.6792067289352417,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,4249,36,0.5823681354522705,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,4299,36,0.6950221061706543,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,4349,37,0.5695663094520569,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,4399,37,0.569553554058075,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,4449,38,0.7714015245437622,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,4499,38,0.5647164583206177,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,4549,38,0.560560405254364,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,4599,39,0.5900799036026001,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,4649,39,0.5639848113059998,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,4699,40,0.6245507597923279,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,4749,40,0.5728156566619873,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,train/loss,4799,40,0.5704052448272705,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/CER,119,1,672.3748168945312,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/CER,239,2,100.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/CER,359,3,100.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/CER,479,4,100.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/CER,599,5,100.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/CER,719,6,100.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/CER,839,7,100.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/CER,959,8,100.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/CER,1079,9,99.97784423828125,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/CER,1199,10,99.95569610595703,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/CER,1319,11,99.2246322631836,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/CER,1439,12,97.98404693603516,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/CER,1559,13,88.2809066772461,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/CER,1679,14,81.23615264892578,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/CER,1799,15,72.95082092285156,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/CER,1919,16,51.129817962646484,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/CER,2039,17,48.73726272583008,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/CER,2159,18,39.87594223022461,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/CER,2279,19,36.619407653808594,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/CER,2399,20,34.98006057739258,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/CER,2519,21,33.540096282958984,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/CER,2639,22,30.638015747070312,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/CER,2759,23,29.48604393005371,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/CER,2879,24,28.51129913330078,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/CER,2999,25,27.78023910522461,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/CER,3119,26,28.311918258666992,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/CER,3239,27,25.58706283569336,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/CER,3359,28,25.27691650390625,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/CER,3479,29,25.83074951171875,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/CER,3599,30,22.751440048217773,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/CER,3719,31,23.460346221923828,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/CER,3839,32,22.33052635192871,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/CER,3959,33,21.510854721069336,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/CER,4079,34,21.31147575378418,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/CER,4199,35,21.00132942199707,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/CER,4319,36,20.8241024017334,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/CER,4439,37,20.314577102661133,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/CER,4559,38,20.02658462524414,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/CER,4679,39,20.09304428100586,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/CER,4799,40,20.13735008239746,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/DER,119,1,584.758544921875,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/DER,239,2,0.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/DER,359,3,0.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/DER,479,4,0.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/DER,599,5,0.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/DER,719,6,0.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/DER,839,7,0.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/DER,959,8,0.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/DER,1079,9,0.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/DER,1199,10,0.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/DER,1319,11,0.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/DER,1439,12,0.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/DER,1559,13,0.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/DER,1679,14,0.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/DER,1799,15,0.04430660232901573,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/DER,1919,16,1.0633584260940552,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/DER,2039,17,0.9525919556617737,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/DER,2159,18,5.272485733032227,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/DER,2279,19,3.588834762573242,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/DER,2399,20,2.193176746368408,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/DER,2519,21,2.724855899810791,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/DER,2639,22,2.4147098064422607,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/DER,2759,23,2.791315793991089,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/DER,2879,24,2.9020824432373047,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/DER,2999,25,2.326096534729004,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/DER,3119,26,2.6140894889831543,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/DER,3239,27,2.9906957149505615,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/DER,3359,28,2.237483501434326,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/DER,3479,29,2.0602569580078125,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/DER,3599,30,2.326096534729004,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/DER,3719,31,1.7722641229629517,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/DER,3839,32,2.1045634746551514,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/DER,3959,33,1.5507310628890991,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/DER,4079,34,2.6140894889831543,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/DER,4199,35,2.348249912261963,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/DER,4319,36,2.4590163230895996,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/DER,4439,37,2.0602569580078125,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/DER,4559,38,2.193176746368408,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/DER,4679,39,2.0159504413604736,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/DER,4799,40,2.0602569580078125,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/IER,119,1,0.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/IER,239,2,100.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/IER,359,3,100.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/IER,479,4,100.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/IER,599,5,100.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/IER,719,6,100.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/IER,839,7,100.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/IER,959,8,100.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/IER,1079,9,99.97784423828125,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/IER,1199,10,99.95569610595703,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/IER,1319,11,99.13602447509766,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/IER,1439,12,97.91758728027344,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/IER,1559,13,87.394775390625,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/IER,1679,14,78.40052795410156,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/IER,1799,15,66.99158477783203,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/IER,1919,16,29.66326904296875,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/IER,2039,17,27.315019607543945,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/IER,2159,18,7.421355724334717,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/IER,2279,19,9.680992126464844,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/IER,2399,20,12.472308158874512,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/IER,2519,21,10.035445213317871,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/IER,2639,22,8.639787673950195,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/IER,2759,23,7.02259635925293,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/IER,2879,24,6.335844039916992,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/IER,2999,25,7.731502056121826,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/IER,3119,26,7.5099687576293945,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/IER,3239,27,4.541426658630371,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/IER,3359,28,5.937084674835205,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/IER,3479,29,7.354896068572998,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/IER,3599,30,4.89587926864624,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/IER,3719,31,6.09215784072876,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/IER,3839,32,5.250332355499268,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/IER,3959,33,5.715551853179932,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/IER,4079,34,4.342046737670898,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/IER,4199,35,4.319893836975098,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/IER,4319,36,4.364200115203857,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/IER,4439,37,4.585733413696289,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/IER,4559,38,4.098360538482666,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/IER,4679,39,4.231280326843262,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/IER,4799,40,4.209126949310303,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/SER,119,1,87.61630249023438,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/SER,239,2,0.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/SER,359,3,0.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/SER,479,4,0.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/SER,599,5,0.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/SER,719,6,0.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/SER,839,7,0.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/SER,959,8,0.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/SER,1079,9,0.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/SER,1199,10,0.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/SER,1319,11,0.08861320465803146,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/SER,1439,12,0.06645990163087845,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/SER,1559,13,0.8861320614814758,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/SER,1679,14,2.835622549057007,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/SER,1799,15,5.914931297302246,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/SER,1919,16,20.40319061279297,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/SER,2039,17,20.469650268554688,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/SER,2159,18,27.182100296020508,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/SER,2279,19,23.349578857421875,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/SER,2399,20,20.314577102661133,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/SER,2519,21,20.779796600341797,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/SER,2639,22,19.58351707458496,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/SER,2759,23,19.672130584716797,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/SER,2879,24,19.273372650146484,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/SER,2999,25,17.722640991210938,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/SER,3119,26,18.1878604888916,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/SER,3239,27,18.05493927001953,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/SER,3359,28,17.10234832763672,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/SER,3479,29,16.41559600830078,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/SER,3599,30,15.529463768005371,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/SER,3719,31,15.59592342376709,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/SER,3839,32,14.975631713867188,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/SER,3959,33,14.244572639465332,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/SER,4079,34,14.355339050292969,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/SER,4199,35,14.333185195922852,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/SER,4319,36,14.000885963439941,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/SER,4439,37,13.668586730957031,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/SER,4559,38,13.73504638671875,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/SER,4679,39,13.845812797546387,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/SER,4799,40,13.867966651916504,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/loss,119,1,108.7960205078125,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/loss,239,2,3.404496431350708,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/loss,359,3,3.400174617767334,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/loss,479,4,3.164485216140747,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/loss,599,5,3.122758388519287,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/loss,719,6,3.101222515106201,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/loss,839,7,3.0879502296447754,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/loss,959,8,2.9220595359802246,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/loss,1079,9,2.853348731994629,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/loss,1199,10,2.7734334468841553,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/loss,1319,11,2.664156913757324,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/loss,1439,12,2.3959970474243164,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/loss,1559,13,2.1012063026428223,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/loss,1679,14,1.9620858430862427,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/loss,1799,15,1.7633295059204102,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/loss,1919,16,1.5862668752670288,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/loss,2039,17,1.444905161857605,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/loss,2159,18,1.3298094272613525,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/loss,2279,19,1.1469383239746094,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/loss,2399,20,1.0567082166671753,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/loss,2519,21,1.0105501413345337,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/loss,2639,22,0.9583945274353027,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/loss,2759,23,0.9096384644508362,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/loss,2879,24,0.9000816941261292,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/loss,2999,25,0.8552533388137817,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/loss,3119,26,0.8630777597427368,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/loss,3239,27,0.8049406409263611,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/loss,3359,28,0.784684956073761,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/loss,3479,29,0.786594033241272,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/loss,3599,30,0.7212108969688416,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/loss,3719,31,0.7263395190238953,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/loss,3839,32,0.7151049375534058,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/loss,3959,33,0.6878806352615356,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/loss,4079,34,0.6842522025108337,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/loss,4199,35,0.6569452881813049,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/loss,4319,36,0.6622387170791626,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/loss,4439,37,0.6483063697814941,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/loss,4559,38,0.6366217732429504,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/loss,4679,39,0.6339309215545654,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E5_low_pass,E5 Low-pass,phase2,val/loss,4799,40,0.6339315176010132,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,lr-Adam,0,,9.99999993922529e-09,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,lr-Adam,120,,0.00011112000356661156,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,lr-Adam,240,,0.000222229995415546,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,lr-Adam,360,,0.00033333999454043806,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,lr-Adam,480,,0.00044445000821724534,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,lr-Adam,600,,0.0005555599927902222,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,lr-Adam,720,,0.000666669977363199,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,lr-Adam,840,,0.0007777800201438367,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,lr-Adam,960,,0.0008888900047168136,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,lr-Adam,1080,,0.0010000000474974513,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,lr-Adam,1200,,0.0010000000474974513,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,lr-Adam,1320,,0.0009972637053579092,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,lr-Adam,1440,,0.0009890847140923142,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,lr-Adam,1560,,0.0009755527134984732,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,lr-Adam,1680,,0.0009568159584887326,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,lr-Adam,1800,,0.0009330796892754734,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,lr-Adam,1920,,0.0009046039776876569,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,lr-Adam,2040,,0.0008717008167877793,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,lr-Adam,2160,,0.0008347307448275387,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,lr-Adam,2280,,0.0007940987125039101,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,lr-Adam,2400,,0.0007502500084228814,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,lr-Adam,2520,,0.0007036649622023106,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,lr-Adam,2640,,0.0006548539968207479,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,lr-Adam,2760,,0.0006043518660590053,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,lr-Adam,2880,,0.0005527119501493871,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,lr-Adam,3000,,0.0005005000275559723,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,lr-Adam,3120,,0.00044828804675489664,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,lr-Adam,3240,,0.00039664810174144804,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,lr-Adam,3360,,0.0003461460000835359,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,lr-Adam,3480,,0.0002973350347019732,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,lr-Adam,3600,,0.0002507499884814024,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,lr-Adam,3720,,0.00020690126984845847,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,lr-Adam,3840,,0.00016626926662866026,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,lr-Adam,3960,,0.0001292991655645892,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,lr-Adam,4080,,9.639601194066927e-05,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,lr-Adam,4200,,6.79203076288104e-05,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,lr-Adam,4320,,4.41840456915088e-05,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,lr-Adam,4440,,2.544727067288477e-05,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,lr-Adam,4560,,1.1915273717022501e-05,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,lr-Adam,4680,,3.736313374247402e-06,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/CER,119,1,939.5140380859375,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/CER,239,2,108.17321014404297,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/CER,359,3,100.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/CER,479,4,100.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/CER,599,5,100.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/CER,719,6,100.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/CER,839,7,100.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/CER,959,8,99.99725341796875,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/CER,1079,9,99.9587631225586,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/CER,1199,10,99.87468719482422,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/CER,1319,11,99.59883117675781,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/CER,1439,12,98.43598937988281,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/CER,1559,13,94.18144226074219,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/CER,1679,14,85.77593994140625,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/CER,1799,15,79.1417236328125,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/CER,1919,16,66.11408996582031,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/CER,2039,17,51.67136764526367,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/CER,2159,18,46.455631256103516,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/CER,2279,19,42.338443756103516,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/CER,2399,20,40.117252349853516,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/CER,2519,21,39.40624237060547,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/CER,2639,22,36.4407958984375,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/CER,2759,23,35.61119079589844,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/CER,2879,24,34.162933349609375,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/CER,2999,25,32.533390045166016,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/CER,3119,26,31.513832092285156,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/CER,3239,27,30.610836029052734,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/CER,3359,28,31.936437606811523,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/CER,3479,29,28.706512451171875,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/CER,3599,30,27.35341453552246,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/CER,3719,31,26.34911346435547,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/CER,3839,32,26.644027709960938,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/CER,3959,33,24.91689682006836,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/CER,4079,34,23.813711166381836,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/CER,4199,35,24.21997833251953,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/CER,4319,36,23.383886337280273,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/CER,4439,37,23.343215942382812,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/CER,4559,38,22.29444122314453,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/CER,4679,39,21.906618118286133,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/CER,4799,40,21.79796600341797,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/DER,119,1,852.0743408203125,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/DER,239,2,8.624676704406738,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/DER,359,3,0.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/DER,479,4,0.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/DER,599,5,0.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/DER,719,6,0.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/DER,839,7,0.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/DER,959,8,0.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/DER,1079,9,0.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/DER,1199,10,0.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/DER,1319,11,0.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/DER,1439,12,0.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/DER,1559,13,0.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/DER,1679,14,0.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/DER,1799,15,0.012414820492267609,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/DER,1919,16,0.13745704293251038,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/DER,2039,17,0.8876350522041321,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/DER,2159,18,1.5731357336044312,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/DER,2279,19,2.0318703651428223,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/DER,2399,20,2.128126859664917,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/DER,2519,21,2.2324378490448,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/DER,2639,22,2.249993085861206,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/DER,2759,23,2.3208866119384766,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/DER,2879,24,2.373361110687256,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/DER,2999,25,2.3199779987335205,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/DER,3119,26,2.424776792526245,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/DER,3239,27,2.3503270149230957,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/DER,3359,28,2.428286552429199,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/DER,3479,29,2.420466423034668,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/DER,3599,30,2.2416093349456787,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/DER,3719,31,2.35750150680542,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/DER,3839,32,2.363438844680786,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/DER,3959,33,2.2234175205230713,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/DER,4079,34,2.1849963665008545,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/DER,4199,35,2.3904106616973877,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/DER,4319,36,2.4147002696990967,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/DER,4439,37,2.203096628189087,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/DER,4559,38,2.230821132659912,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/DER,4679,39,2.1443967819213867,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/DER,4799,40,2.081580400466919,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/IER,119,1,0.035835377871990204,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/IER,239,2,97.962890625,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/IER,359,3,100.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/IER,479,4,100.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/IER,599,5,100.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/IER,719,6,100.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/IER,839,7,100.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/IER,959,8,99.99588012695312,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/IER,1079,9,99.9532699584961,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/IER,1199,10,99.85678100585938,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/IER,1319,11,99.56585693359375,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/IER,1439,12,98.31472778320312,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/IER,1559,13,93.7677001953125,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/IER,1679,14,84.52932739257812,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/IER,1799,15,76.01732635498047,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/IER,1919,16,55.86666488647461,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/IER,2039,17,30.0626163482666,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/IER,2159,18,20.838546752929688,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/IER,2279,19,16.66299057006836,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/IER,2399,20,14.601696968078613,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/IER,2519,21,14.45166301727295,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/IER,2639,22,12.64846134185791,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/IER,2759,23,11.857121467590332,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/IER,2879,24,11.060110092163086,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/IER,2999,25,10.324934959411621,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/IER,3119,26,9.415298461914062,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/IER,3239,27,9.46617317199707,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/IER,3359,28,10.421682357788086,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/IER,3479,29,9.021613121032715,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/IER,3599,30,8.201345443725586,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/IER,3719,31,7.77741003036499,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/IER,3839,32,7.971622467041016,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/IER,3959,33,7.209555625915527,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/IER,4079,34,6.799598693847656,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/IER,4199,35,6.871913909912109,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/IER,4319,36,6.5526123046875,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/IER,4439,37,6.702630043029785,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/IER,4559,38,6.247676372528076,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/IER,4679,39,6.087231159210205,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/IER,4799,40,6.224049091339111,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/SER,119,1,87.40386199951172,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/SER,239,2,1.5856411457061768,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/SER,359,3,0.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/SER,479,4,0.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/SER,599,5,0.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/SER,719,6,0.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/SER,839,7,0.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/SER,959,8,0.0013744193129241467,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/SER,1079,9,0.0054979040287435055,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/SER,1199,10,0.01790214329957962,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/SER,1319,11,0.032972920686006546,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/SER,1439,12,0.12126222997903824,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/SER,1559,13,0.4137457013130188,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/SER,1679,14,1.2466154098510742,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/SER,1799,15,3.1119816303253174,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/SER,1919,16,10.109965324401855,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/SER,2039,17,20.72111701965332,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/SER,2159,18,24.043949127197266,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/SER,2279,19,23.64358139038086,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/SER,2399,20,23.387428283691406,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/SER,2519,21,22.722143173217773,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/SER,2639,22,21.542341232299805,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/SER,2759,23,21.433181762695312,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/SER,2879,24,20.729461669921875,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/SER,2999,25,19.88847541809082,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/SER,3119,26,19.673757553100586,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/SER,3239,27,18.794336318969727,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/SER,3359,28,19.086469650268555,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/SER,3479,29,17.26443099975586,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/SER,3599,30,16.910459518432617,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/SER,3719,31,16.214202880859375,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/SER,3839,32,16.3089656829834,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/SER,3959,33,15.48392391204834,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/SER,4079,34,14.829116821289062,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/SER,4199,35,14.957653999328613,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/SER,4319,36,14.416573524475098,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/SER,4439,37,14.43748950958252,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/SER,4559,38,13.815943717956543,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/SER,4679,39,13.6749906539917,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/SER,4799,40,13.492337226867676,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,49,1,111.60031127929688,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,99,1,122.50802612304688,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,149,2,5.928776741027832,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,199,2,3.5571773052215576,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,249,3,3.6989707946777344,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,299,3,3.554905891418457,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,349,3,3.2635440826416016,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,399,4,3.278594493865967,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,449,4,3.277296543121338,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,499,5,3.2361817359924316,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,549,5,3.157954216003418,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,599,5,3.1002256870269775,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,649,6,3.296881675720215,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,699,6,3.079183578491211,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,749,7,3.124359607696533,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,799,7,3.459608554840088,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,849,8,3.082655191421509,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,899,8,3.068833589553833,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,949,8,2.887056589126587,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,999,9,3.062008857727051,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,1049,9,3.0655813217163086,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,1099,10,2.8564705848693848,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,1149,10,2.944671630859375,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,1199,10,2.8416991233825684,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,1249,11,2.8774495124816895,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,1299,11,2.8344993591308594,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,1349,12,2.580678939819336,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,1399,12,2.5263915061950684,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,1449,13,2.2966556549072266,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,1499,13,2.359339714050293,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,1549,13,2.379316568374634,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,1599,14,2.2053327560424805,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,1649,14,2.0264720916748047,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,1699,15,1.9617009162902832,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,1749,15,1.947527527809143,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,1799,15,1.8338035345077515,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,1849,16,1.8326599597930908,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,1899,16,1.798903465270996,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,1949,17,1.5053645372390747,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,1999,17,1.511713981628418,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,2049,18,1.4143073558807373,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,2099,18,1.4538960456848145,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,2149,18,1.4276455640792847,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,2199,19,1.3071256875991821,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,2249,19,1.274073839187622,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,2299,20,1.2424662113189697,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,2349,20,1.198667287826538,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,2399,20,1.3291467428207397,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,2449,21,1.2343034744262695,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,2499,21,1.2887276411056519,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,2549,22,1.0527489185333252,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,2599,22,1.0889487266540527,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,2649,23,1.0765702724456787,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,2699,23,1.2739115953445435,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,2749,23,1.2041878700256348,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,2799,24,1.1866837739944458,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,2849,24,1.1187634468078613,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,2899,25,0.987859308719635,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,2949,25,0.9941272735595703,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,2999,25,1.103688359260559,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,3049,26,1.080978274345398,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,3099,26,0.8680363893508911,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,3149,27,0.9715555906295776,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,3199,27,1.0445945262908936,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,3249,28,1.001617431640625,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,3299,28,1.0861998796463013,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,3349,28,1.073073148727417,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,3399,29,1.013302206993103,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,3449,29,0.8466054797172546,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,3499,30,0.6996632814407349,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,3549,30,0.8699905872344971,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,3599,30,0.7516995072364807,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,3649,31,0.881240725517273,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,3699,31,0.80778968334198,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,3749,32,0.9076851010322571,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,3799,32,0.8327592611312866,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,3849,33,0.772631049156189,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,3899,33,0.7560731768608093,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,3949,33,0.7326977252960205,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,3999,34,0.6952577829360962,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,4049,34,0.7511557340621948,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,4099,35,0.7264550924301147,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,4149,35,0.8373332619667053,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,4199,35,0.8116167187690735,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,4249,36,0.7778816819190979,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,4299,36,0.7219188213348389,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,4349,37,0.7368258237838745,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,4399,37,0.6830704212188721,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,4449,38,0.8602144122123718,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,4499,38,0.6891008019447327,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,4549,38,0.6475042104721069,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,4599,39,0.7341265678405762,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,4649,39,0.6682184934616089,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,4699,40,0.71282559633255,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,4749,40,0.625909686088562,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,train/loss,4799,40,0.6265723705291748,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/CER,119,1,672.8843383789062,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/CER,239,2,100.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/CER,359,3,100.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/CER,479,4,100.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/CER,599,5,100.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/CER,719,6,100.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/CER,839,7,100.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/CER,959,8,100.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/CER,1079,9,100.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/CER,1199,10,100.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/CER,1319,11,99.02525329589844,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/CER,1439,12,97.0536117553711,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/CER,1559,13,85.95480346679688,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/CER,1679,14,82.91980743408203,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/CER,1799,15,71.57731628417969,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/CER,1919,16,47.828975677490234,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/CER,2039,17,51.01905059814453,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/CER,2159,18,40.18608856201172,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/CER,2279,19,38.08152389526367,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/CER,2399,20,36.50864028930664,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/CER,2519,21,34.75852966308594,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/CER,2639,22,34.647762298583984,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/CER,2759,23,32.3216667175293,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/CER,2879,24,31.900753021240234,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/CER,2999,25,28.88790512084961,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/CER,3119,26,28.99867057800293,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/CER,3239,27,27.381479263305664,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/CER,3359,28,28.954364776611328,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/CER,3479,29,25.963668823242188,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/CER,3599,30,25.653522491455078,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/CER,3719,31,27.647319793701172,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/CER,3839,32,24.568010330200195,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/CER,3959,33,23.216659545898438,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/CER,4079,34,23.659725189208984,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/CER,4199,35,23.039432525634766,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/CER,4319,36,21.887460708618164,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/CER,4439,37,22.020381927490234,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/CER,4559,38,21.510854721069336,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/CER,4679,39,21.289321899414062,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/CER,4799,40,21.400089263916016,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/DER,119,1,585.2237548828125,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/DER,239,2,0.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/DER,359,3,0.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/DER,479,4,0.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/DER,599,5,0.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/DER,719,6,0.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/DER,839,7,0.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/DER,959,8,0.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/DER,1079,9,0.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/DER,1199,10,0.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/DER,1319,11,0.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/DER,1439,12,0.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/DER,1559,13,0.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/DER,1679,14,0.022153301164507866,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/DER,1799,15,0.022153301164507866,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/DER,1919,16,2.0159504413604736,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/DER,2039,17,0.7975188493728638,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/DER,2159,18,6.42445707321167,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/DER,2279,19,3.677448034286499,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/DER,2399,20,3.3673017024993896,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/DER,2519,21,2.813469171524048,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/DER,2639,22,4.142667293548584,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/DER,2759,23,3.0350022315979004,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/DER,2879,24,2.281790018081665,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/DER,2999,25,3.278688430786133,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/DER,3119,26,3.9211342334747314,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/DER,3239,27,2.6362428665161133,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/DER,3359,28,3.3894550800323486,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/DER,3479,29,2.1488702297210693,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/DER,3599,30,2.326096534729004,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/DER,3719,31,2.4811697006225586,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/DER,3839,32,2.193176746368408,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/DER,3959,33,2.835622549057007,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/DER,4079,34,2.5254762172698975,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/DER,4199,35,2.303943395614624,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/DER,4319,36,2.658396005630493,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/DER,4439,37,2.5254762172698975,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/DER,4559,38,2.5919361114501953,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/DER,4679,39,2.4368631839752197,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/DER,4799,40,2.348249912261963,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/IER,119,1,0.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/IER,239,2,100.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/IER,359,3,100.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/IER,479,4,100.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/IER,599,5,100.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/IER,719,6,100.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/IER,839,7,100.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/IER,959,8,100.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/IER,1079,9,100.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/IER,1199,10,100.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/IER,1319,11,99.00310516357422,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/IER,1439,12,96.87638092041016,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/IER,1559,13,84.55915069580078,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/IER,1679,14,80.77093505859375,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/IER,1799,15,64.97563171386719,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/IER,1919,16,24.67877769470215,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/IER,2039,17,32.609657287597656,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/IER,2159,18,7.199822902679443,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/IER,2279,19,10.67789077758789,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/IER,2399,20,10.633584022521973,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/IER,2519,21,11.209569931030273,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/IER,2639,22,8.48471450805664,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/IER,2759,23,8.174568176269531,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/IER,2879,24,9.703145980834961,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/IER,2999,25,6.978289604187012,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/IER,3119,26,5.095259189605713,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/IER,3239,27,6.823216438293457,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/IER,3359,28,6.933983325958252,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/IER,3479,29,7.6207356452941895,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/IER,3599,30,6.867523193359375,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/IER,3719,31,7.820115089416504,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/IER,3839,32,6.6681437492370605,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/IER,3959,33,5.006646156311035,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/IER,4079,34,5.671245098114014,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/IER,4199,35,5.006646156311035,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/IER,4319,36,5.028799057006836,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/IER,4439,37,5.050952434539795,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/IER,4559,38,4.585733413696289,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/IER,4679,39,4.718653202056885,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/IER,4799,40,5.095259189605713,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/SER,119,1,87.66061401367188,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/SER,239,2,0.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/SER,359,3,0.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/SER,479,4,0.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/SER,599,5,0.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/SER,719,6,0.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/SER,839,7,0.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/SER,959,8,0.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/SER,1079,9,0.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/SER,1199,10,0.0,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/SER,1319,11,0.022153301164507866,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/SER,1439,12,0.17722640931606293,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/SER,1559,13,1.3956578969955444,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/SER,1679,14,2.1267168521881104,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/SER,1799,15,6.579530239105225,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/SER,1919,16,21.134248733520508,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/SER,2039,17,17.611873626708984,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/SER,2159,18,26.56180763244629,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/SER,2279,19,23.726184844970703,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/SER,2399,20,22.507753372192383,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/SER,2519,21,20.735488891601562,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/SER,2639,22,22.020381927490234,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/SER,2759,23,21.11209487915039,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/SER,2879,24,19.915817260742188,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/SER,2999,25,18.63092613220215,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/SER,3119,26,19.982276916503906,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/SER,3239,27,17.922019958496094,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/SER,3359,28,18.63092613220215,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/SER,3479,29,16.194063186645508,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/SER,3599,30,16.459901809692383,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/SER,3719,31,17.34603500366211,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/SER,3839,32,15.706689834594727,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/SER,3959,33,15.374390602111816,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/SER,4079,34,15.463004112243652,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/SER,4199,35,15.728843688964844,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/SER,4319,36,14.200265884399414,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/SER,4439,37,14.443952560424805,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/SER,4559,38,14.333185195922852,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/SER,4679,39,14.133806228637695,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/SER,4799,40,13.956579208374023,percent
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/loss,119,1,108.79743957519531,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/loss,239,2,3.4080376625061035,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/loss,359,3,3.4022393226623535,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/loss,479,4,3.163227081298828,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/loss,599,5,3.1139702796936035,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/loss,719,6,3.1097257137298584,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/loss,839,7,3.0822482109069824,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/loss,959,8,2.9090921878814697,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/loss,1079,9,2.8544087409973145,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/loss,1199,10,2.771491765975952,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/loss,1319,11,2.6203880310058594,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/loss,1439,12,2.3753256797790527,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/loss,1559,13,2.1119229793548584,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/loss,1679,14,1.9956209659576416,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/loss,1799,15,1.7716096639633179,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/loss,1919,16,1.5944007635116577,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/loss,2039,17,1.502801537513733,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/loss,2159,18,1.3563653230667114,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/loss,2279,19,1.1702057123184204,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/loss,2399,20,1.1368138790130615,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/loss,2519,21,1.083975076675415,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/loss,2639,22,1.0713194608688354,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/loss,2759,23,1.01150381565094,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/loss,2879,24,0.9705876708030701,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/loss,2999,25,0.9154855012893677,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/loss,3119,26,0.9207518696784973,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/loss,3239,27,0.8518474698066711,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/loss,3359,28,0.8911434412002563,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/loss,3479,29,0.8176308274269104,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/loss,3599,30,0.8017258048057556,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/loss,3719,31,0.8570212125778198,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/loss,3839,32,0.7703357338905334,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/loss,3959,33,0.7352569699287415,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/loss,4079,34,0.7391308546066284,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/loss,4199,35,0.7375471591949463,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/loss,4319,36,0.6987423896789551,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/loss,4439,37,0.7122757434844971,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/loss,4559,38,0.6967914700508118,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/loss,4679,39,0.6867751479148865,unitless
+phase2/cnn_bigru_ctc/20261207-202120-573505/E6_low_pass_notch,E6 Low-pass + notch,phase2,val/loss,4799,40,0.6904162168502808,unitless

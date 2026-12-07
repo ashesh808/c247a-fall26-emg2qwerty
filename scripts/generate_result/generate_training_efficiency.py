@@ -1,9 +1,10 @@
-"""Export Requirement D results for TDS Conv-CTC or BiLSTM-CTC training subsets.
+"""Export Requirement D results for TDS, BiLSTM, or CNN–BiGRU training subsets.
 
 From the repository root:
     python -m pip install matplotlib tensorboard pyyaml
     python scripts/generate_result/generate_training_efficiency.py
     python scripts/generate_result/generate_training_efficiency.py --model bilstm_ctc
+    python scripts/generate_result/generate_training_efficiency.py --model cnn_bigru_ctc
 """
 
 import argparse
@@ -31,6 +32,7 @@ LOGS = ROOT / "logs"
 MODELS = {
     "tds_conv_ctc": ("TDS Conv-CTC", "emg2qwerty.lightning.TDSConvCTCModule"),
     "bilstm_ctc": ("BiLSTM-CTC", "emg2qwerty.lightning.BiLSTMCTCModule"),
+    "cnn_bigru_ctc": ("CNN–BiGRU-CTC", "emg2qwerty.lightning.CNNBiGRUCTCModule"),
 }
 METRICS = ("CER", "IER", "DER", "SER", "loss")
 SPLITS = ("val", "test")
@@ -295,7 +297,7 @@ def write_figures(
             color = COLORS[index % len(COLORS)]
             label = f"{run.count} sessions"
             if len(counts) < len(runs):
-                label += f" ({run.directory.name})"
+                label += f" ({run.directory.parent.name}/{run.directory.name})"
             ax.plot(domain, [point.value for point in series], label=label, color=color)
             ax.scatter(
                 run.best.step + 1 if by_step else run.best_epoch,
@@ -384,7 +386,7 @@ def main() -> None:
     parser.add_argument(
         "--output-dir",
         type=Path,
-        help="Defaults to results/<model>/requirement_d in the repository.",
+        help="Defaults to the model's results directory under requirement_d.",
     )
     args = parser.parse_args()
     if args.model == "tds_conv_ctc":
@@ -393,12 +395,13 @@ def main() -> None:
         default_runs = tds_logs / "2026-12-06"
         default_baseline = tds_logs / "21-41-35"
     else:
-        bilstm_logs = LOGS / "bilstm"
-        default_runs = bilstm_logs / "requirement_d" / args.model / "runs"
-        default_baseline = bilstm_logs / "baseline" / args.model / "runs" / "full_data"
+        model_logs = LOGS / args.model.removesuffix("_ctc")
+        default_runs = model_logs / "requirement_d" / args.model
+        default_baseline = model_logs / "baseline" / args.model / "runs" / "full_data"
     runs_dir = args.runs_dir or default_runs
     baseline_dir = args.baseline_dir or default_baseline
-    output = args.output_dir or ROOT / "results" / args.model / "requirement_d"
+    result_name = "cnn_bigru" if args.model == "cnn_bigru_ctc" else args.model
+    output = args.output_dir or ROOT / "results" / result_name / "requirement_d"
     model_label, model_target = MODELS[args.model]
     try:
         reference = read_run(baseline_dir, model_target)
@@ -410,7 +413,7 @@ def main() -> None:
     settings = settings_for_comparison(reference.config)
     runs = []
     skipped = []
-    for path in sorted(runs_dir.glob("*/hydra_configs/config.yaml")):
+    for path in sorted(runs_dir.rglob("hydra_configs/config.yaml")):
         directory = path.parent.parent
         if directory.resolve() == baseline_dir.resolve():
             continue
