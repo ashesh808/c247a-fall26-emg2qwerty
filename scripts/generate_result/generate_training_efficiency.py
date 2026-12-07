@@ -2,7 +2,7 @@
 
 From the repository root:
     python -m pip install matplotlib tensorboard pyyaml
-    python scripts/generate_results/generate_training_efficiency.py
+    python scripts/generate_result/generate_training_efficiency.py
 """
 
 import argparse
@@ -368,7 +368,8 @@ def main() -> None:
     parser.add_argument(
         "--output-dir",
         type=Path,
-        default=ROOT / "results" / "tds_conv_ctc" / "training_efficiency",
+        default=ROOT / "results" / "tds_conv_ctc" / "requirement_d",
+        help="Defaults to results/tds_conv_ctc/requirement_d in the repository.",
     )
     args = parser.parse_args()
     try:

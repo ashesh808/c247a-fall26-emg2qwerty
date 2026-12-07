@@ -1,7 +1,11 @@
-"""Summarize the saved TDS Conv-CTC preprocessing and augmentation experiments.
+"""Summarize the saved Requirement B preprocessing and augmentation experiments.
 
 Install with: python -m pip install 'matplotlib>=3.7' tensorboard pyyaml
-Run with: python scripts/experiments/generate_results.py --model tds_conv_ctc
+Run with: python scripts/generate_result/generate_requirement_b_results.py
+
+The default run also exports a standalone report for a single baseline run.
+Use --output-dir to write only the comparison, or set --baseline-output-dir
+to export the baseline to a custom directory.
 """
 
 import argparse
@@ -14,7 +18,6 @@ from collections import Counter
 from collections.abc import Iterator
 from dataclasses import dataclass
 from pathlib import Path
-from typing import TYPE_CHECKING
 
 import matplotlib
 import yaml
@@ -25,15 +28,9 @@ from tensorboard.backend.event_processing.event_accumulator import (
     ScalarEvent,
 )
 
-
-if TYPE_CHECKING or __package__:
-    from .common import ROOT
-else:
-    from common import ROOT
-
-
 matplotlib.use("Agg")
 
+ROOT = Path(__file__).resolve().parents[2]
 ERRORS = {"IER": "Insertion", "DER": "Deletion", "SER": "Substitution"}
 METRICS = ("CER", *ERRORS, "loss")
 SPLITS = {"val": "Validation", "test": "Test"}
@@ -100,8 +97,12 @@ def discover_runs(
         yield directory.name, log.parents[2].name, directory, log
 
     for log in sorted(logs.rglob("results.txt")):
+        group = log.relative_to(logs).parts[0]
+        # Suite baselines belong to their own cohort. Pass its root to --logs-dir.
+        if group == "suites" or group.startswith("phase"):
+            continue
         hydra = log.parent / "hydra_configs" / "hydra.yaml"
-        if not hydra.is_file() or log.relative_to(logs).parts[0].startswith("phase"):
+        if not hydra.is_file():
             continue
         try:
             choices = yaml.safe_load(hydra.read_text())["hydra"]["runtime"]["choices"]
@@ -290,6 +291,59 @@ def save_figure(fig, output: Path, filename: str) -> str:
     fig.savefig(output / filename, dpi=200)
     plt.close(fig)
     return f"figures/{filename}"
+
+
+def write_baseline(output: Path, logs: Path, model: str, run: Run) -> None:
+    output.mkdir(parents=True, exist_ok=True)
+    write_csvs(output, logs, [run], baseline=None)
+
+    lines = [
+        f"# {model} baseline results",
+        "",
+        f"The stock log-spectrogram pipeline achieved "
+        f"**{run.metrics['val/CER']:.2f}% validation CER** and "
+        f"**{run.metrics['test/CER']:.2f}% test CER**.",
+        "",
+        "## Run details",
+        "",
+        f"- Source log `{run.log.relative_to(logs).as_posix()}`.",
+    ]
+    if run.checkpoint_epoch is not None:
+        lines.append(
+            f"- Selected checkpoint at epoch {run.checkpoint_epoch} "
+            f"and optimizer step {run.checkpoint_step}."
+        )
+    if run.config:
+        dataset = run.config.get("dataset", {})
+        counts = ", ".join(
+            f"{len(dataset[split])} {label}"
+            for split, label in (
+                ("train", "training"),
+                ("val", "validation"),
+                ("test", "test"),
+            )
+            if split in dataset
+        )
+        if counts:
+            lines.append(f"- Recording session counts were {counts}.")
+        metadata = (
+            ("Training seed", run.config.get("seed")),
+            ("Batch size", run.config.get("batch_size")),
+            ("Configured epochs", run.config.get("trainer", {}).get("max_epochs")),
+        )
+        lines.extend(
+            f"- {label} was {value}." for label, value in metadata if value is not None
+        )
+    lines += [
+        "",
+        "## Data",
+        "",
+        "- Validation and test error rates and CTC loss. "
+        "[Checkpoint metrics CSV](checkpoint_metrics.csv)",
+        "- Scalars from training and validation during fitting. "
+        "[Training metrics CSV](training_metrics.csv)",
+    ]
+    (output / "summary.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 
 def checkpoint_plots(
@@ -542,7 +596,7 @@ def write_summary(
     ranked = sorted(runs, key=lambda run: run.metrics["val/CER"])
     best = ranked[0]
     lines = [
-        f"# {model} experiment results",
+        f"# {model} Requirement B results",
         "",
         f"{len(runs)} completed runs ranked by validation character error rate (CER). "
         "Test scores evaluate the checkpoint selected by validation CER for each run.",
@@ -648,10 +702,22 @@ def main() -> None:
     )
     parser.add_argument("--logs-dir", type=Path, default=ROOT / "logs")
     parser.add_argument(
-        "--output-dir", type=Path, help="Defaults to results/<model> in the repository."
+        "--output-dir",
+        type=Path,
+        help="Defaults to results/<model>/requirement_b in the repository.",
+    )
+    parser.add_argument(
+        "--baseline-output-dir",
+        type=Path,
+        help=(
+            "Write the baseline export here. "
+            "The default run uses results/<model>/baseline."
+        ),
     )
     args = parser.parse_args()
-    output = args.output_dir or ROOT / "results" / args.model
+    results_name = "cnn_bigru" if args.model == "cnn_bigru_ctc" else args.model
+    model_results = ROOT / "results" / results_name
+    output = args.output_dir or model_results / "requirement_b"
     warnings = []
     runs = []
     for source in discover_runs(args.logs_dir, args.model, warnings):
@@ -694,7 +760,19 @@ def main() -> None:
             )
             run.label = f"{run.label} ({timestamp})"
     baselines = [run for run in runs if run.phase == "baseline"]
-    baseline = baselines[0] if len(baselines) == 1 else None
+    reference = baselines[0] if len(baselines) == 1 else None
+    baseline_output = args.baseline_output_dir
+    if baseline_output is None and args.output_dir is None and reference is not None:
+        baseline_output = model_results / "baseline"
+    if baseline_output is not None:
+        if reference is None:
+            parser.error("The baseline export requires a single reference run.")
+        if baseline_output.resolve() == output.resolve():
+            parser.error(
+                "The baseline and Requirement B output directories must differ."
+            )
+
+    baseline = reference
     if baseline and any(
         not run.config
         or any(run.config.get(key) != baseline.config.get(key) for key in CONTEXT_KEYS)
@@ -730,6 +808,9 @@ def main() -> None:
     write_csvs(output, args.logs_dir, runs, baseline)
     write_summary(output, args.model, runs, baseline, figures, warnings)
     print(f"Wrote {len(runs)} runs and {len(figures)} figures to {output}")
+    if baseline_output is not None and reference is not None:
+        write_baseline(baseline_output, args.logs_dir, args.model, reference)
+        print(f"Wrote the baseline export to {baseline_output}")
 
 
 if __name__ == "__main__":

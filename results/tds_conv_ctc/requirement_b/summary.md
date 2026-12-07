@@ -1,4 +1,4 @@
-# tds_conv_ctc experiment results
+# tds_conv_ctc Requirement B results
 
 7 completed runs ranked by validation character error rate (CER). Test scores evaluate the checkpoint selected by validation CER for each run.
 
