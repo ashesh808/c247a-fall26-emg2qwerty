@@ -3,7 +3,9 @@
 \usepackage[final]{neurips_2024}
 \usepackage[T1]{fontenc}
 \usepackage{booktabs}
+\usepackage{graphicx}
 \usepackage{microtype}
+\usepackage{placeins}
 \usepackage[hidelinks]{hyperref}
 
 \title{Keystroke Prediction from sEMG Signals}
@@ -26,69 +28,237 @@
 \maketitle
 
 \begin{abstract}
-  % TODO: Summarize the architecture comparison, augmentation experiments,
-  % and main results.
+  We study keystroke decoding from surface electromyography (sEMG) on a single
+  participant of the emg2qwerty dataset. The time-depth separable (TDS)
+  convolutional baseline achieves 22.35\% validation and 23.45\% test
+  character error rate (CER). A convolutional encoder with a bidirectional
+  gated recurrent unit (CNN--BiGRU) reports 20.29\% validation and 19.13\%
+  test CER. All six added augmentation and filtering settings increased CER
+  over the TDS baseline. In a separate data-efficiency experiment, TDS test
+  CER fell from 100.00\% with two training sessions to 61.75\% with eight
+  and 23.45\% with all sixteen.
 \end{abstract}
 
 % Course limit: 7 pages, excluding the contribution statement, AI usage statement,
 % and references.
 \section{Introduction}
-% TODO: Motivate the architecture and augmentation research questions.
-% End with a short bullet list of the approaches, experiments, and key findings.
+Decoding typed text from sEMG could allow typing without a physical keyboard,
+including for people who cannot use one. A decoder trained on the available
+recordings must then work on a new session.
+
+The TDS convolutional baseline \citep{sivakumar2024emg2qwerty} models time
+through a fixed convolutional receptive field. Muscle activity preceding a
+keystroke overlaps with activity from neighbouring keystrokes. A recurrent
+layer can carry this context across an entire window, and a convolutional
+front end can extract local features before that recurrent layer. We compare
+the reported CNN--BiGRU and TDS error rates.
+
+Between sessions, electrode placement, signal amplitude, noise level, and
+typing speed can vary. The baseline already uses band rotation, temporal
+alignment jitter, and SpecAugment against some of these effects. We ask
+whether additional perturbations that target amplitude drift, sensor noise,
+and typing-speed variation, and filtering before the spectrogram, further
+reduce CER on a held-out session.
+
+We also ask how much training data the TDS model needs. We vary the number
+of training sessions while keeping the encoder, CTC objective, decoder, and
+held-out sessions fixed. We use validation to select checkpoints and reserve
+the test session for final evaluation.
+
+\begin{itemize}
+  \item \textbf{Architecture comparison.} The available CNN--BiGRU
+    evaluation reports lower CER than the TDS baseline on both splits.
+  \item \textbf{Raw-signal augmentation.} Channel gain jitter has the lowest
+    validation CER among the four added augmentation settings.
+  \item \textbf{Deterministic preprocessing.} A 450\,Hz low-pass filter alone
+    gives lower CER than the same filter combined with a 60\,Hz notch.
+  \item \textbf{Training data efficiency.} TDS error rates decline as the
+    training set grows from two to sixteen sessions.
+\end{itemize}
 
 \section{Methods}
 
 \subsection{Dataset and Evaluation Protocol}
-% TODO: Describe the emg2qwerty single-participant session split and preprocessing.
-% Explain validation-based model selection, final test evaluation, and CER.
+The full-data TDS experiments use the course split for emg2qwerty participant 89335547
+\citep{sivakumar2024emg2qwerty}, with 16 training sessions, one validation
+session, and one test session. CER is the number of character insertions,
+deletions, and substitutions divided by the number of reference characters.
+For each TDS run, we select the checkpoint with the lowest validation CER
+and evaluate that checkpoint on both splits.
 
 \subsection{TDS Convolutional Baseline}
 The reference model uses time-depth separable (TDS) convolutions with
 connectionist temporal classification (CTC) \citep{sivakumar2024emg2qwerty}.
-% TODO: Document this run's training settings, decoder, and augmentation settings.
+The encoder uses log-spectrogram features, a rotation-invariant projection,
+and four TDS blocks. The baseline includes training-time band rotation,
+temporal alignment jitter, and SpecAugment. All TDS runs use 40 epochs, a
+batch size of 32, Adam, greedy CTC decoding, and training seed 1501.
 
-\subsection{CNN and RNN Architectures}
-% TODO: Describe the recurrent model and any CNN--RNN hybrid.
-% State which training and evaluation settings match the TDS run.
+\subsection{CNN--BiGRU Architecture}
+The hybrid retains the spectrogram normalization and rotation-invariant
+projection. Its encoder uses TDS convolutional blocks for local feature
+extraction, followed by a bidirectional GRU to incorporate context from both
+directions within a window. A projection and residual connection combine
+the recurrent features with the convolutional features before the CTC
+classifier.
 
-\subsection{Data Augmentation}
-% TODO: Specify the training-time transforms and their settings.
-% Describe the control and which model and settings are held fixed.
+\subsection{Data Augmentation and Preprocessing}
+The four training-only settings add channel gain jitter with standard
+deviation 0.1, Gaussian noise at 30\,dB signal-to-noise ratio, both gain and
+noise, or a length-preserving time warp with local rate changes up to 5\%.
+The two preprocessing settings apply a 450\,Hz low-pass filter, either
+alone or with a 60\,Hz notch filter of quality factor $Q=30$. Filtering is
+applied before the spectrogram in all three splits. Every setting retains
+the stock TDS training augmentations.
+
+\subsection{Training Data Efficiency}
+We train the stock TDS model on nested subsets of 2, 4, and 8 sessions and
+use the earlier 16-session baseline as the full-data reference. The
+fractions refer to the number of recording sessions. All four runs use
+the same validation and test sessions, batch size, seed, and 40-epoch
+schedule. The smaller subsets supply fewer optimizer updates per epoch.
 
 \section{Results}
 
-\subsection{TDS Baseline}
+\subsection{Architecture Comparison}
+Table~\ref{tab:architecture} shows the TDS baseline and the available
+CNN--BiGRU evaluation. The CNN--BiGRU reports CER lower by 2.06 percentage
+points on validation and 4.32 percentage points on test. On test, the
+largest decrease among the logged error components is in IER, from 5.34\%
+to 2.07\%.
+
 \begin{table}[htbp]
   \centering
-  \caption{TDS baseline results. CER is the character error rate. IER, DER, and
-    SER are the insertion, deletion, and substitution error rates.}
-  \label{tab:tds-baseline}
-  \begin{tabular}{@{}lrrrrr@{}}
+  \caption{Reported evaluation metrics for the two architectures. IER, DER,
+    and SER denote the logged insertion, deletion, and substitution error rates.}
+  \label{tab:architecture}
+  \begin{tabular}{@{}llrrrrr@{}}
     \toprule
-    Split & CER (\%) & IER (\%) & DER (\%) & SER (\%) & CTC loss \\
+    Model & Split & CER (\%) & IER (\%) & DER (\%) & SER (\%) & CTC loss \\
     \midrule
-    Validation & 22.35 & 5.96 & 1.75 & 14.64 & 0.7373 \\
-    Test       & 23.45 & 5.34 & 1.79 & 16.32 & 0.7693 \\
+    TDS & Validation & 22.35 & 5.96 & 1.75 & 14.64 & 0.7373 \\
+        & Test       & 23.45 & 5.34 & 1.79 & 16.32 & 0.7693 \\
+    \midrule
+    CNN--BiGRU & Validation & \textbf{20.29} & 4.14 & 2.22 & 13.93 & 0.6439 \\
+               & Test       & \textbf{19.13} & 2.07 & 2.64 & 14.42 & 0.6215 \\
     \bottomrule
   \end{tabular}
 \end{table}
 
-\subsection{Architecture Comparison}
-% TODO: Compare the evaluated architectures with the TDS baseline using CER.
+\subsection{TDS Augmentation and Preprocessing}
+The stock TDS pipeline has the lowest validation and test CER
+(Table~\ref{tab:tds-interventions}). Channel gain jitter leads the added
+augmentations by validation CER, trailing the control by 0.84 percentage
+points on validation and 0.37 on test. Adding the 60\,Hz notch to the
+450\,Hz low-pass filter increases validation and test CER by 0.55 and 0.39
+percentage points, respectively.
 
-\subsection{Data Augmentation}
-% TODO: Report CER for each augmentation setting and its control.
+\begin{table}[htbp]
+  \centering
+  \caption{TDS results for the stock pipeline and six interventions. Epoch
+    denotes the validation-selected checkpoint, counted from 1.}
+  \label{tab:tds-interventions}
+  \begin{tabular}{@{}lrrr@{}}
+    \toprule
+    TDS setting & Epoch & Val.\ CER (\%) & Test CER (\%) \\
+    \midrule
+    Stock pipeline & 40 & \textbf{22.35} & \textbf{23.45} \\
+    \addlinespace
+    \multicolumn{4}{@{}l}{\textit{Training-only augmentation}} \\
+    Channel gain jitter   & 40 & 23.19 & 23.82 \\
+    Gaussian noise        & 40 & 23.57 & 24.59 \\
+    Gain jitter and noise & 38 & 23.50 & 24.62 \\
+    Time warping          & 40 & 26.94 & 25.89 \\
+    \addlinespace
+    \multicolumn{4}{@{}l}{\textit{Preprocessing on all splits}} \\
+    450\,Hz low-pass                  & 40 & 23.39 & 26.24 \\
+    450\,Hz low-pass + 60\,Hz notch   & 40 & 23.95 & 26.63 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+Figure~\ref{fig:tds-learning} shows the in-training CER trajectories. The
+selected checkpoint occurs at epoch 40 in six runs. The combined gain and
+noise run reaches its lowest validation CER at epoch 38.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\linewidth,trim={0 0 0 17pt},clip]{../results/tds_conv_ctc/figures/05_cer_learning_curves.png}
+  \caption{TDS training and validation CER across 40 epochs. The markers in
+    the validation panel identify the selected checkpoints. Both panels use
+    a logarithmic CER scale.}
+  \label{fig:tds-learning}
+\end{figure}
+
+\subsection{Training Data Efficiency}
+Validation and test CER fall at each increase in the number of training
+sessions (Table~\ref{tab:tds-efficiency}, Figure~\ref{fig:tds-efficiency}).
+The two-session run reports 100.00\% CER on both splits. The largest
+improvement between adjacent tested settings occurs from 8 to 16 sessions,
+with declines of 42.60 percentage points on validation and 38.30 on test.
+
+\begin{table}[htbp]
+  \centering
+  \caption{TDS data efficiency under a fixed 40-epoch schedule. Updates are
+    total optimizer steps at the end of training. CER is reported for the
+    validation-selected checkpoint of each run.}
+  \label{tab:tds-efficiency}
+  \begin{tabular}{@{}rrrrr@{}}
+    \toprule
+    Training sessions & Share (\%) & Updates & Val.\ CER (\%) & Test CER (\%) \\
+    \midrule
+     2 &  12.5 &   720 & 100.00 & 100.00 \\
+     4 &  25.0 & 1,280 &  91.80 &  90.45 \\
+     8 &  50.0 & 2,480 &  64.95 &  61.75 \\
+    16 & 100.0 & 4,800 & \textbf{22.35} & \textbf{23.45} \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.9\linewidth]{../results/tds_conv_ctc/training_efficiency/figures/01_cer_vs_training_sessions.png}
+  \caption{Validation and test CER as a function of the number of training
+    sessions for the stock TDS model.}
+  \label{fig:tds-efficiency}
+\end{figure}
+\FloatBarrier
 
 \section{Discussion}
-% TODO: Interpret the architecture and augmentation results and discuss limitations.
+The CNN--BiGRU has the lowest reported CER. Its bidirectional context could
+help distinguish adjacent keystrokes whose muscle activity overlaps. The
+available CNN--BiGRU output contains split-level metrics, and the run
+configuration is unavailable. The measured gap is therefore a descriptive
+comparison with the TDS baseline.
 
+We tested the six TDS interventions on top of the stock training
+augmentations. The effect of filtering was larger on test than
+on validation, with the low-pass condition increasing CER by 2.79 and 1.04
+percentage points, respectively. The two held-out sessions can differ in
+their signal characteristics, and the tested cutoff may remove useful
+signal along with noise. These comparisons cover one participant, one
+training seed, and a single setting for each transform. Repeated runs and a
+sweep of augmentation strengths or cutoffs would help establish which
+differences generalize.
+
+The data-efficiency results measure the effect of training on fewer
+recording sessions for the same number of epochs. At epoch 40, training
+CER was 66.21\% with eight sessions and 21.93\% with sixteen. The
+eight-session run also received roughly half the updates of the full-data
+run. Session diversity and the optimization budget therefore vary
+together, and each fraction uses a single selection of sessions.
+Equal-update runs and additional session subsets would help isolate these
+effects.
+
+\clearpage
 \section*{Contribution Statement}
 % TODO: Describe each member's contributions to implementation, experiments,
 % analysis, and writing.
 
 \section*{AI Usage Statement}
-OpenAI Codex was used to prepare the report outline and transcribe the TDS
-baseline metrics from the run output.
+OpenAI Codex was used to prepare the report outline, write scripts to
+summarize the TDS run logs and generate figures, and transcribe the
+CNN--BiGRU metrics from the evaluation output.
 % TODO: Add any other AI-assisted tools used in the project and describe their roles.
 
 \begin{thebibliography}{1}
