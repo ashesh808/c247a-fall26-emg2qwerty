@@ -595,6 +595,8 @@ def write_summary(
 ) -> None:
     ranked = sorted(runs, key=lambda run: run.metrics["val/CER"])
     best = ranked[0]
+    phases = {run.phase for run in runs}
+    coverage = list(warnings)
     lines = [
         f"# {model} Requirement B results",
         "",
@@ -613,6 +615,10 @@ def write_summary(
                 f"- **{heading}.** {best_phase.label} led with "
                 f"{best_phase.metrics['val/CER']:.2f}% validation CER "
                 f"and {best_phase.metrics['test/CER']:.2f}% test CER."
+            )
+        else:
+            coverage.append(
+                f"The supplied logs contain zero completed {heading.lower()} runs."
             )
     if (
         baseline
@@ -665,11 +671,15 @@ def write_summary(
         "A positive CER change indicates a higher error rate than the baseline.",
     ]
     if baseline:
-        lines.append(
+        notes = [
             "- The baseline includes stock band rotation, temporal jitter and "
-            "SpecAugment. Phase 1 adds training-only augmentations. "
-            "Phase 2 filters all three splits."
-        )
+            "SpecAugment."
+        ]
+        if "phase1" in phases:
+            notes.append("Phase 1 adds training-only augmentations.")
+        if "phase2" in phases:
+            notes.append("Phase 2 filters all three splits.")
+        lines.append(" ".join(notes))
         if baseline.config and all(
             run.config.get("seed") == baseline.config.get("seed") for run in runs
         ):
@@ -683,12 +693,12 @@ def write_summary(
                     "- The comparison covers one participant and one training seed "
                     f"({baseline.config['seed']})."
                 )
-    if warnings:
+    if coverage:
         lines += [
             "",
             "## Input coverage",
             "",
-            *[f"- {message}" for message in warnings],
+            *[f"- {message}" for message in coverage],
         ]
     (output / "summary.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
 
@@ -722,7 +732,11 @@ def main() -> None:
     results_name = "cnn_bigru" if args.model == "cnn_bigru_ctc" else args.model
     model_results = ROOT / "results" / results_name
     logs_root = ROOT / "logs"
-    log_subdir = {"bilstm_ctc": "bilstm", "tds_conv_ctc": "tds"}.get(args.model, "")
+    log_subdir = {
+        "bilstm_ctc": "bilstm",
+        "cnn_bigru_ctc": "cnn_bigru",
+        "tds_conv_ctc": "tds",
+    }.get(args.model, "")
     model_logs = logs_root / log_subdir
     logs = args.logs_dir or (model_logs if model_logs.is_dir() else logs_root)
     output = args.output_dir or model_results / "requirement_b"

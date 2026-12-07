@@ -30,13 +30,13 @@
 \begin{abstract}
   We study keystroke decoding from surface electromyography (sEMG) on a single
   participant of the emg2qwerty dataset. Under matched training settings,
-  the time-depth separable (TDS) convolutional baseline reaches 22.35\%
-  validation and 23.45\% test character error rate (CER), while a
-  bidirectional LSTM (BiLSTM) reaches 30.22\% and 30.26\%. A separate
-  CNN--BiGRU evaluation reports 20.29\% and 19.13\%. All six added
-  augmentation and filtering settings raise validation CER for both TDS
-  and BiLSTM. With eight training sessions, test CER is 61.75\% for TDS
-  and 99.50\% for BiLSTM, compared with 23.45\% and 30.26\% using all sixteen.
+  CNN--BiGRU achieves 21.42\% validation and 22.07\% test character error
+  rate (CER). The time-depth separable (TDS) and bidirectional LSTM
+  (BiLSTM) baselines reach 22.35\%/23.45\% and 30.22\%/30.26\%,
+  respectively. Gaussian noise reduces CNN--BiGRU validation CER to
+  18.52\%, with 19.84\% test CER. All six added augmentation and filtering
+  settings raise validation CER for TDS and BiLSTM. With eight sessions,
+  test CER is 61.75\% for TDS and 99.50\% for BiLSTM.
 \end{abstract}
 
 % Course limit: 7 pages, excluding the contribution statement, AI usage statement,
@@ -51,8 +51,7 @@ through a fixed convolutional receptive field. Muscle activity preceding a
 keystroke overlaps with activity from neighbouring keystrokes. A recurrent
 layer can carry this context across an entire window, and a convolutional
 front end can extract local features before that recurrent layer. We compare
-TDS and BiLSTM under matched training settings and include the available
-CNN--BiGRU evaluation.
+TDS, BiLSTM, and CNN--BiGRU under matched training settings.
 
 Between sessions, electrode placement, signal amplitude, noise level, and
 typing speed can vary. The baseline already uses band rotation, temporal
@@ -66,35 +65,35 @@ vary the number of training sessions while keeping the encoder, CTC
 objective, decoder, and held-out sessions fixed.
 
 \begin{itemize}
-  \item \textbf{Architecture comparison.} TDS has lower validation and test
-    CER than BiLSTM under the shared training protocol.
-  \item \textbf{Raw-signal augmentation.} Channel gain jitter leads the TDS
-    augmentations by validation CER, and Gaussian noise leads for BiLSTM.
+  \item \textbf{Architecture comparison.} CNN--BiGRU has the lowest
+    validation and test CER under the shared baseline protocol.
+  \item \textbf{Raw-signal augmentation.} Gaussian noise leads by validation
+    CER among the added settings for CNN--BiGRU and BiLSTM. Channel gain
+    jitter leads for TDS.
   \item \textbf{Deterministic preprocessing.} A 450\,Hz low-pass filter alone
     gives lower CER than the same filter combined with a 60\,Hz notch.
-  \item \textbf{Training data efficiency.} Both models improve with more
+  \item \textbf{Training data efficiency.} TDS and BiLSTM improve with more
     training sessions, with the largest gains from eight to sixteen.
 \end{itemize}
 
 \section{Methods}
 
 \subsection{Dataset and Evaluation Protocol}
-The full-data TDS and BiLSTM experiments use the course split for emg2qwerty participant 89335547
-\citep{sivakumar2024emg2qwerty}, with 16 training sessions, one validation
-session, and one test session. CER is the number of character insertions,
-deletions, and substitutions divided by the number of reference characters.
-For each TDS and BiLSTM run, we select the checkpoint with the lowest
-validation CER and evaluate that checkpoint on both held-out splits.
+The full-data experiments use the course split for emg2qwerty participant
+89335547 \citep{sivakumar2024emg2qwerty}, with 16 training sessions, one
+validation session, and one test session. CER is the number of character
+insertions, deletions, and substitutions divided by the number of reference
+characters. For each run we select the checkpoint with the lowest
+validation CER and evaluate it on both held-out splits.
 
 \subsection{TDS Convolutional Baseline}
 The reference model uses time-depth separable (TDS) convolutions with
 connectionist temporal classification (CTC) \citep{sivakumar2024emg2qwerty}.
 The encoder uses log-spectrogram features, a rotation-invariant projection,
 and four TDS blocks. The baseline includes training-time band rotation,
-temporal alignment jitter, and SpecAugment. All TDS and BiLSTM runs use 40
-epochs, a batch size of 32, Adam, greedy CTC decoding, and training seed
-1501. For each matched condition the saved configurations differ only in
-the model module.
+temporal alignment jitter, and SpecAugment. All runs use 40 epochs, a batch
+size of 32, Adam, greedy CTC decoding, and training seed 1501. For each
+matched condition the saved configurations differ only in the model module.
 
 \subsection{BiLSTM Architecture}
 The BiLSTM uses the same spectrogram normalization and bandwise
@@ -105,12 +104,11 @@ features feed a linear CTC classifier. Packed sequences keep right padding
 out of the recurrence for variable-length batches.
 
 \subsection{CNN--BiGRU Architecture}
-The hybrid retains the spectrogram normalization and rotation-invariant
-projection. Its encoder uses TDS convolutional blocks for local feature
-extraction, followed by a bidirectional GRU to incorporate context from both
-directions within a window. A projection and residual connection combine
-the recurrent features with the convolutional features before the CTC
-classifier.
+The hybrid retains the common spectrogram frontend. It uses two 24-channel
+TDS convolutional blocks with temporal kernel width 32, followed by two
+bidirectional gated recurrent unit (GRU) layers with 384 hidden units per
+direction and dropout 0.2. A projection and residual connection combine the
+recurrent and convolutional features before the CTC classifier.
 
 \subsection{Data Augmentation and Preprocessing}
 The four training-only settings add channel gain jitter with standard
@@ -118,8 +116,9 @@ deviation 0.1, Gaussian noise at 30\,dB signal-to-noise ratio, both gain and
 noise, or a length-preserving time warp with local rate changes up to 5\%.
 The two preprocessing settings apply a 450\,Hz low-pass filter, either
 alone or with a 60\,Hz notch filter of quality factor $Q=30$. Filtering is
-applied before the spectrogram in all three splits. We test each setting
-for TDS and BiLSTM, retaining the stock training augmentations.
+applied before the spectrogram in all three splits. We test augmentation
+for all three models and filtering for TDS and BiLSTM. Each setting retains
+the stock training augmentations.
 
 \subsection{Training Data Efficiency}
 We train TDS and BiLSTM with the stock pipeline on nested subsets of 2, 4,
@@ -131,19 +130,17 @@ subsets supply fewer optimizer updates per epoch.
 \section{Results}
 
 \subsection{Architecture Comparison}
-With matched training settings, TDS has lower CER than BiLSTM by 7.86
-percentage points on validation and 6.81 on test
-(Table~\ref{tab:architecture}). The largest component of the test CER
-gap is substitution error rate (16.32\% for TDS and 20.51\% for BiLSTM).
-The separate CNN--BiGRU evaluation reports CER 2.06 percentage points below
-TDS on validation and 4.32 below on test.
+Under the shared protocol, CNN--BiGRU has the lowest baseline CER
+(Table~\ref{tab:architecture}), by 0.93 percentage points on validation and
+1.38 on test relative to TDS. TDS improves on BiLSTM by 7.86 points on
+validation and 6.81 on test. Substitution error rate accounts for the largest
+part of the BiLSTM--TDS test gap (20.51\% versus 16.32\%).
 
 \begin{table}[htbp]
   \centering
-  \caption{Full-data evaluation metrics. TDS and BiLSTM use matched training
-    settings. The CNN--BiGRU metrics come from a separate reported
-    evaluation. IER, DER, and SER denote the logged insertion, deletion,
-    and substitution error rates.}
+  \caption{Full-data baseline metrics under matched training settings.
+    IER, DER, and SER denote the logged insertion, deletion, and
+    substitution error rates.}
   \label{tab:architecture}
   \begin{tabular}{@{}llrrrrr@{}}
     \toprule
@@ -155,67 +152,67 @@ TDS on validation and 4.32 below on test.
     BiLSTM & Validation & 30.22 & 11.79 & 1.66 & 16.77 & 0.9741 \\
            & Test       & 30.26 &  7.67 & 2.07 & 20.51 & 0.9576 \\
     \midrule
-    CNN--BiGRU & Validation & \textbf{20.29} & 4.14 & 2.22 & 13.93 & 0.6439 \\
-               & Test       & \textbf{19.13} & 2.07 & 2.64 & 14.42 & 0.6215 \\
+    CNN--BiGRU & Validation & \textbf{21.42} & 4.81 & 2.84 & 13.78 & 0.6795 \\
+               & Test       & \textbf{22.07} & 2.59 & 3.05 & 16.43 & 0.6826 \\
     \bottomrule
   \end{tabular}
 \end{table}
 
 \subsection{Augmentation and Preprocessing}
-The stock pipeline has the lowest validation CER for both architectures
-(Table~\ref{tab:interventions}). Channel gain jitter comes closest to
-stock TDS, with increases of 0.84 percentage points on validation and 0.37
-on test. Gaussian noise comes closest for BiLSTM, increasing validation
-CER by 0.29 points while lowering test CER by 0.78 points. The low-pass and
-notch filters raise CER on both splits for both architectures.
+Three augmentations lower CNN--BiGRU validation CER
+(Table~\ref{tab:interventions}). Gaussian noise leads on validation at
+18.52\% CER, a decrease of 2.90 percentage points, with test CER of
+19.84\%. The gain and gain-plus-noise runs tie at 18.98\% test CER.
+The stock pipeline has the lowest validation CER for TDS and BiLSTM.
+Gain jitter comes closest for TDS, raising validation CER by 0.84 points.
+Gaussian noise raises BiLSTM validation CER by 0.29 points and lowers
+its test CER by 0.78 points.
 
 \begin{table}[htbp]
   \centering
   \caption{Character error rate (\%) for the stock pipeline and six
     interventions. Each test score uses its run's validation-selected
-    checkpoint. Bold indicates the lowest CER for each model and split.}
+    checkpoint. Bold marks the lowest CER per model and split. Dashes
+    indicate unavailable CNN--BiGRU filtering results.}
   \label{tab:interventions}
-  \begin{tabular}{@{}lrrrr@{}}
+  \begin{tabular}{@{}lrrrrrr@{}}
     \toprule
-    & \multicolumn{2}{c}{TDS} & \multicolumn{2}{c}{BiLSTM} \\
-    \cmidrule(lr){2-3} \cmidrule(l){4-5}
-    Setting & Validation & Test & Validation & Test \\
+    & \multicolumn{2}{c}{TDS} & \multicolumn{2}{c}{BiLSTM}
+    & \multicolumn{2}{c}{CNN--BiGRU} \\
+    \cmidrule(lr){2-3} \cmidrule(lr){4-5} \cmidrule(l){6-7}
+    Setting & Val. & Test & Val. & Test & Val. & Test \\
     \midrule
-    Stock pipeline & \textbf{22.35} & \textbf{23.45} & \textbf{30.22} & 30.26 \\
+    Stock pipeline & \textbf{22.35} & \textbf{23.45} & \textbf{30.22} & 30.26 & 21.42 & 22.07 \\
     \addlinespace
-    \multicolumn{5}{@{}l}{\textit{Training-only augmentation}} \\
-    Channel gain jitter   & 23.19 & 23.82 & 34.98 & 34.28 \\
-    Gaussian noise        & 23.57 & 24.59 & 30.51 & \textbf{29.48} \\
-    Gain jitter and noise & 23.50 & 24.62 & 31.46 & 31.08 \\
-    Time warping          & 26.94 & 25.89 & 34.49 & 31.25 \\
+    \multicolumn{7}{@{}l}{\textit{Training-only augmentation}} \\
+    Channel gain jitter   & 23.19 & 23.82 & 34.98 & 34.28 & 19.32 & \textbf{18.98} \\
+    Gaussian noise        & 23.57 & 24.59 & 30.51 & \textbf{29.48} & \textbf{18.52} & 19.84 \\
+    Gain jitter and noise & 23.50 & 24.62 & 31.46 & 31.08 & 19.54 & \textbf{18.98} \\
+    Time warping          & 26.94 & 25.89 & 34.49 & 31.25 & 22.06 & 22.04 \\
     \addlinespace
-    \multicolumn{5}{@{}l}{\textit{Preprocessing on all splits}} \\
-    450\,Hz low-pass                  & 23.39 & 26.24 & 53.32 & 52.30 \\
-    450\,Hz low-pass + 60\,Hz notch   & 23.95 & 26.63 & 56.54 & 56.49 \\
+    \multicolumn{7}{@{}l}{\textit{Preprocessing on all splits}} \\
+    450\,Hz low-pass                  & 23.39 & 26.24 & 53.32 & 52.30 & --- & --- \\
+    450\,Hz low-pass + 60\,Hz notch   & 23.95 & 26.63 & 56.54 & 56.49 & --- & --- \\
     \bottomrule
   \end{tabular}
 \end{table}
 
-Figures~\ref{fig:tds-learning} and~\ref{fig:bilstm-learning} show the
-learning curves. The stock TDS checkpoint is selected at epoch 40 and the
-stock BiLSTM checkpoint at epoch 36, counting from one.
+Figure~\ref{fig:learning-curves} shows the learning curves. The stock
+checkpoints for TDS, BiLSTM, and CNN--BiGRU are selected at epochs 40, 36,
+and 35, respectively, counting from one.
 
 \begin{figure}[htbp]
   \centering
-  \includegraphics[width=\linewidth,trim={0 0 0 17pt},clip]{figures/tds_cer_learning_curves.png}
-  \caption{TDS training and validation CER across 40 epochs. The markers in
-    the validation panel identify the selected checkpoints. Both panels use
-    a logarithmic CER scale.}
-  \label{fig:tds-learning}
-\end{figure}
-
-\begin{figure}[htbp]
-  \centering
-  \includegraphics[width=\linewidth,trim={0 0 0 17pt},clip]{figures/bilstm_cer_learning_curves.png}
-  \caption{BiLSTM training and validation CER across 40 epochs. The
-    validation panel marks the selected checkpoints. Both panels use a
-    logarithmic CER scale.}
-  \label{fig:bilstm-learning}
+  \textbf{TDS}\par
+  \includegraphics[width=0.9\linewidth,trim={0 0 0 17pt},clip]{figures/tds_cer_learning_curves.png}\par\medskip
+  \textbf{BiLSTM}\par
+  \includegraphics[width=0.9\linewidth,trim={0 0 0 17pt},clip]{figures/bilstm_cer_learning_curves.png}\par\medskip
+  \textbf{CNN--BiGRU}\par
+  \includegraphics[width=0.9\linewidth,trim={0 0 0 17pt},clip]{figures/cnn_bigru_cer_learning_curves.png}
+  \caption{Training and validation CER across 40 epochs, shown on a
+    logarithmic scale. Validation markers identify the selected checkpoints.
+    The CNN--BiGRU row covers the baseline and four augmentation runs.}
+  \label{fig:learning-curves}
 \end{figure}
 \FloatBarrier
 
@@ -252,19 +249,18 @@ Test CER falls by 69.25 percentage points for BiLSTM and 38.30 for TDS.
   \includegraphics[width=0.85\linewidth]{figures/tds_cer_vs_training_sessions.png}\par\medskip
   \textbf{BiLSTM}\par
   \includegraphics[width=0.85\linewidth,trim={0 0 0 17pt},clip]{figures/bilstm_cer_vs_training_sessions.png}
-  \caption{Validation and test CER as a function of the number of training
-    sessions for the stock architectures.}
+  \caption{Validation and test CER by training session count for TDS and
+    BiLSTM with the stock pipeline.}
   \label{fig:data-efficiency}
 \end{figure}
-\FloatBarrier
+\clearpage
 
 \section{Discussion}
-TDS yields lower CER than the standalone BiLSTM under the shared protocol.
-The CNN--BiGRU has the lowest reported CER. Its combination of local
-convolutions and bidirectional context could help distinguish adjacent
-keystrokes whose muscle activity overlaps. The available CNN--BiGRU output
-contains split-level metrics, and the run configuration is unavailable.
-The comparison with TDS and BiLSTM is therefore descriptive.
+CNN--BiGRU yields the lowest baseline CER under the shared protocol.
+Its combination of local convolutions and bidirectional context could
+help distinguish adjacent keystrokes whose muscle activity overlaps.
+The matched 30\,dB noise runs suggest that the effect of a fixed
+augmentation can vary with the encoder.
 
 The 450\,Hz low-pass filter raises test CER by 22.04 percentage points for
 BiLSTM and 2.79 for TDS. Adding the 60\,Hz notch raises test CER further
@@ -281,15 +277,13 @@ optimization budget vary together, and each fraction uses a single
 selection of sessions. Equal-update runs and additional subsets would
 help isolate these effects.
 
-\clearpage
 \section*{Contribution Statement}
 % TODO: Describe each member's contributions to implementation, experiments,
 % analysis, and writing.
 
 \section*{AI Usage Statement}
-OpenAI Codex was used to prepare the report outline, write scripts to
-summarize the TDS and BiLSTM run logs and generate figures, and transcribe
-the CNN--BiGRU metrics from the evaluation output.
+OpenAI Codex was used to prepare the report outline and write scripts to
+summarize run logs and generate figures for all three architectures.
 % TODO: Add any other AI-assisted tools used in the project and describe their roles.
 
 \begin{thebibliography}{1}
