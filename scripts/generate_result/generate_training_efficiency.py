@@ -1,8 +1,9 @@
-"""Export Requirement D results for the TDS Conv-CTC training subsets.
+"""Export Requirement D results for TDS Conv-CTC or BiLSTM-CTC training subsets.
 
 From the repository root:
     python -m pip install matplotlib tensorboard pyyaml
     python scripts/generate_result/generate_training_efficiency.py
+    python scripts/generate_result/generate_training_efficiency.py --model bilstm_ctc
 """
 
 import argparse
@@ -27,6 +28,10 @@ matplotlib.use("Agg")
 
 ROOT = Path(__file__).resolve().parents[2]
 LOGS = ROOT / "logs"
+MODELS = {
+    "tds_conv_ctc": ("TDS Conv-CTC", "emg2qwerty.lightning.TDSConvCTCModule"),
+    "bilstm_ctc": ("BiLSTM-CTC", "emg2qwerty.lightning.BiLSTMCTCModule"),
+}
 METRICS = ("CER", "IER", "DER", "SER", "loss")
 SPLITS = ("val", "test")
 COLORS = ("#6f5175", "#ba542e", "#287389", "#263343")
@@ -70,10 +75,10 @@ def read_scalars(directory: Path) -> dict[str, dict[int, ScalarEvent]]:
     return scalars
 
 
-def read_run(directory: Path) -> Run:
+def read_run(directory: Path, model_target: str) -> Run:
     config = yaml.safe_load((directory / "hydra_configs" / "config.yaml").read_text())
-    if config["module"]["_target_"] != "emg2qwerty.lightning.TDSConvCTCModule":
-        raise ValueError("the saved encoder is not TDS Conv-CTC")
+    if config["module"]["_target_"] != model_target:
+        raise ValueError(f"the saved encoder differs from {model_target}")
     if config["monitor_metric"] != "val/CER" or config["monitor_mode"] != "min":
         raise ValueError("the saved checkpoint monitor is not minimum validation CER")
     if (
@@ -204,7 +209,9 @@ def write_csvs(output: Path, runs: list[Run], reference: Run) -> None:
                     )
 
 
-def write_figures(output: Path, runs: list[Run], reference: Run) -> None:
+def write_figures(
+    output: Path, model_label: str, runs: list[Run], reference: Run
+) -> None:
     figure_dir = output / "figures"
     figure_dir.mkdir(parents=True, exist_ok=True)
     plt.rcParams.update(
@@ -262,6 +269,9 @@ def write_figures(output: Path, runs: list[Run], reference: Run) -> None:
     )
     ax.grid(axis="y", alpha=0.25)
     ax.legend(loc="lower left", frameon=False, ncol=2)
+    ax.set_title(
+        f"{model_label} error by training set size", loc="left", fontweight="bold"
+    )
     fig.savefig(figure_dir / "01_cer_vs_training_sessions.png", dpi=220)
     plt.close(fig)
 
@@ -273,8 +283,8 @@ def write_figures(output: Path, runs: list[Run], reference: Run) -> None:
         for tick in (10, 20, 30, 50, 100, 200, 500, 1000, 2000)
         if minimum <= tick <= maximum
     ]
-    # Some valid training cohorts can achieve zero CER.
-    use_log = minimum > 0
+    # A log scale retains the late-epoch detail when fit values span decades.
+    use_log = minimum > 0 and maximum >= minimum * 10
     for ax, by_step in zip(axes, (False, True)):
         for index, run in enumerate(runs):
             series = sorted(run.fit["val/CER"].values(), key=lambda event: event.step)
@@ -306,6 +316,7 @@ def write_figures(output: Path, runs: list[Run], reference: Run) -> None:
             ax.set_ylabel("Validation CER (%) on log scale")
         ax.grid(alpha=0.25)
     handles, labels = axes[0].get_legend_handles_labels()
+    fig.suptitle(f"{model_label} validation learning curves", fontweight="bold")
     fig.legend(
         handles,
         labels,
@@ -318,10 +329,10 @@ def write_figures(output: Path, runs: list[Run], reference: Run) -> None:
 
 
 def write_summary(
-    output: Path, runs: list[Run], reference: Run, skipped: list[str]
+    output: Path, model_label: str, runs: list[Run], reference: Run, skipped: list[str]
 ) -> None:
     rows = [
-        "# TDS Conv-CTC training data efficiency",
+        f"# {model_label} training data efficiency",
         "",
         "Requirement D varies the number of training sessions for one participant. "
         "The saved configurations share their validation and test sessions, model, "
@@ -363,31 +374,48 @@ def write_summary(
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    parser.add_argument("--runs-dir", type=Path, default=LOGS / "2026-12-06")
-    parser.add_argument("--baseline-dir", type=Path, default=LOGS / "21-41-35")
+    parser.add_argument("--model", choices=MODELS, default="tds_conv_ctc")
+    parser.add_argument(
+        "--runs-dir", type=Path, help="Directory containing subset runs."
+    )
+    parser.add_argument(
+        "--baseline-dir", type=Path, help="Full-training-set reference run."
+    )
     parser.add_argument(
         "--output-dir",
         type=Path,
-        default=ROOT / "results" / "tds_conv_ctc" / "requirement_d",
-        help="Defaults to results/tds_conv_ctc/requirement_d in the repository.",
+        help="Defaults to results/<model>/requirement_d in the repository.",
     )
     args = parser.parse_args()
+    if args.model == "tds_conv_ctc":
+        # Support both the organized logs directory and the earlier flat layout.
+        tds_logs = LOGS / "tds" if (LOGS / "tds").is_dir() else LOGS
+        default_runs = tds_logs / "2026-12-06"
+        default_baseline = tds_logs / "21-41-35"
+    else:
+        bilstm_logs = LOGS / "bilstm"
+        default_runs = bilstm_logs / "requirement_d" / args.model / "runs"
+        default_baseline = bilstm_logs / "baseline" / args.model / "runs" / "full_data"
+    runs_dir = args.runs_dir or default_runs
+    baseline_dir = args.baseline_dir or default_baseline
+    output = args.output_dir or ROOT / "results" / args.model / "requirement_d"
+    model_label, model_target = MODELS[args.model]
     try:
-        reference = read_run(args.baseline_dir)
+        reference = read_run(baseline_dir, model_target)
     except (KeyError, OSError, TypeError, ValueError, yaml.YAMLError) as error:
         parser.error(
-            f"Cannot read the full-data reference at {args.baseline_dir} ({error})."
+            f"Cannot read the full-data reference at {baseline_dir} ({error})."
         )
 
     settings = settings_for_comparison(reference.config)
     runs = []
     skipped = []
-    for path in sorted(args.runs_dir.glob("*/hydra_configs/config.yaml")):
+    for path in sorted(runs_dir.glob("*/hydra_configs/config.yaml")):
         directory = path.parent.parent
-        if directory.resolve() == args.baseline_dir.resolve():
+        if directory.resolve() == baseline_dir.resolve():
             continue
         try:
-            run = read_run(directory)
+            run = read_run(directory, model_target)
             if settings_for_comparison(run.config) != settings:
                 raise ValueError(
                     "saved settings differ from the reference beyond training sessions"
@@ -403,14 +431,14 @@ def main() -> None:
             continue
         runs.append(run)
     if not runs:
-        parser.error(f"No comparable completed runs in {args.runs_dir}.")
+        parser.error(f"No comparable completed runs in {runs_dir}.")
 
     runs = sorted([*runs, reference], key=lambda run: (run.count, run.directory))
-    args.output_dir.mkdir(parents=True, exist_ok=True)
-    write_csvs(args.output_dir, runs, reference)
-    write_figures(args.output_dir, runs, reference)
-    write_summary(args.output_dir, runs, reference, skipped)
-    print(f"Wrote {len(runs)} runs to {args.output_dir}")
+    output.mkdir(parents=True, exist_ok=True)
+    write_csvs(output, runs, reference)
+    write_figures(output, model_label, runs, reference)
+    write_summary(output, model_label, runs, reference, skipped)
+    print(f"Wrote {len(runs)} runs to {output}")
 
 
 if __name__ == "__main__":

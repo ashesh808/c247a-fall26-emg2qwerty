@@ -700,7 +700,11 @@ def main() -> None:
         default="tds_conv_ctc",
         choices=sorted(p.stem for p in (ROOT / "config/model").glob("*.yaml")),
     )
-    parser.add_argument("--logs-dir", type=Path, default=ROOT / "logs")
+    parser.add_argument(
+        "--logs-dir",
+        type=Path,
+        help="Defaults to the model's log directory if present, then logs/.",
+    )
     parser.add_argument(
         "--output-dir",
         type=Path,
@@ -717,10 +721,14 @@ def main() -> None:
     args = parser.parse_args()
     results_name = "cnn_bigru" if args.model == "cnn_bigru_ctc" else args.model
     model_results = ROOT / "results" / results_name
+    logs_root = ROOT / "logs"
+    log_subdir = {"bilstm_ctc": "bilstm", "tds_conv_ctc": "tds"}.get(args.model, "")
+    model_logs = logs_root / log_subdir
+    logs = args.logs_dir or (model_logs if model_logs.is_dir() else logs_root)
     output = args.output_dir or model_results / "requirement_b"
     warnings = []
     runs = []
-    for source in discover_runs(args.logs_dir, args.model, warnings):
+    for source in discover_runs(logs, args.model, warnings):
         try:
             run = read_run(*source)
         except (
@@ -732,9 +740,7 @@ def main() -> None:
             ValueError,
             yaml.YAMLError,
         ) as error:
-            warnings.append(
-                f"Skipped {source[-1].relative_to(args.logs_dir)} ({error})."
-            )
+            warnings.append(f"Skipped {source[-1].relative_to(logs)} ({error}).")
             continue
         if not run.history:
             warnings.append(
@@ -743,9 +749,7 @@ def main() -> None:
         runs.append(run)
     if not runs:
         details = " ".join(warnings)
-        parser.error(
-            f"No complete runs for {args.model} under {args.logs_dir}. {details}"
-        )
+        parser.error(f"No complete runs for {args.model} under {logs}. {details}")
 
     runs.sort(
         key=lambda run: (run.phase != "baseline", run.phase, run.name, run.directory)
@@ -805,11 +809,11 @@ def main() -> None:
     )
     figures = checkpoint_plots(figure_dir, args.model, runs, baseline)
     figures.update(history_plots(figure_dir, args.model, runs))
-    write_csvs(output, args.logs_dir, runs, baseline)
+    write_csvs(output, logs, runs, baseline)
     write_summary(output, args.model, runs, baseline, figures, warnings)
     print(f"Wrote {len(runs)} runs and {len(figures)} figures to {output}")
     if baseline_output is not None and reference is not None:
-        write_baseline(baseline_output, args.logs_dir, args.model, reference)
+        write_baseline(baseline_output, logs, args.model, reference)
         print(f"Wrote the baseline export to {baseline_output}")
 
 
