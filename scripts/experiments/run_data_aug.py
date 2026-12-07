@@ -11,30 +11,38 @@ from typing import TYPE_CHECKING
 
 
 if TYPE_CHECKING or __package__:
-    from .common import parse_models, run_phase
+    from .common import Experiment, parse_args, run_phases
 else:
-    from common import parse_models, run_phase
+    from common import Experiment, parse_args, run_phases
 
 
 # Prior sEMG augmentation research motivates testing amplitude variation and
 # additive noise. The gain standard deviation and SNR are project settings.
 # https://pmc.ncbi.nlm.nih.gov/articles/PMC7506981/
-EXPERIMENTS: dict[str, dict[str, int | float]] = {
+EXPERIMENTS = (
     # Simulate amplitude differences across electrodes and recording sessions.
-    "E1_channel_gain": {"gain.std": 0.1},
+    Experiment("E1_channel_gain", transforms="augmented", overrides={"gain.std": 0.1}),
     # Add Gaussian noise to each sample, scaled by its channel's signal power.
-    "E2_gaussian_noise": {"noise.snr_db": 30},
+    Experiment(
+        "E2_gaussian_noise", transforms="augmented", overrides={"noise.snr_db": 30}
+    ),
     # Test whether gain and noise offer complementary benefits.
-    "E3_gain_noise": {"gain.std": 0.1, "noise.snr_db": 30},
+    Experiment(
+        "E3_gain_noise",
+        transforms="augmented",
+        overrides={"gain.std": 0.1, "noise.snr_db": 30},
+    ),
     # Limit local speed changes to 5% to keep the distortion small.
-    "E4_time_warp": {"time_warp.max_rate": 0.05},
-}
+    Experiment(
+        "E4_time_warp", transforms="augmented", overrides={"time_warp.max_rate": 0.05}
+    ),
+)
 
 
 def main() -> None:
     """Run the four augmentation settings in order for each selected model."""
-    models = parse_models("Run Phase 1 data augmentation experiments.")
-    run_phase("phase1", models, EXPERIMENTS)
+    models, options = parse_args("Run Phase 1 data augmentation experiments.")
+    run_phases({"phase1": EXPERIMENTS}, models, options)
 
 
 if __name__ == "__main__":

@@ -8,6 +8,7 @@ from collections.abc import Sequence
 
 import torch
 from torch import nn
+from torch.nn.utils.rnn import pack_padded_sequence, pad_packed_sequence
 
 
 class SpectrogramNorm(nn.Module):
@@ -278,6 +279,43 @@ class TDSConvEncoder(nn.Module):
 
     def forward(self, inputs: torch.Tensor) -> torch.Tensor:
         return self.tds_conv_blocks(inputs)  # (T, N, num_features)
+
+
+class BiLSTMEncoder(nn.Module):
+    """Bidirectional LSTM encoder that preserves the input time dimension."""
+
+    def __init__(
+        self,
+        num_features: int,
+        rnn_hidden_size: int,
+        rnn_layers: int,
+        dropout: float,
+    ) -> None:
+        super().__init__()
+        self.lstm = nn.LSTM(
+            input_size=num_features,
+            hidden_size=rnn_hidden_size,
+            num_layers=rnn_layers,
+            dropout=dropout if rnn_layers > 1 else 0.0,
+            bidirectional=True,
+        )
+        self.dropout = nn.Dropout(dropout)
+
+    def forward(
+        self, inputs: torch.Tensor, input_lengths: torch.Tensor | None = None
+    ) -> torch.Tensor:
+        """Encode time-major features into (T, N, 2 * rnn_hidden_size)."""
+        lengths = input_lengths.cpu() if input_lengths is not None else None
+        if lengths is None or torch.all(lengths == inputs.shape[0]):
+            outputs, _ = self.lstm(inputs)
+        else:
+            # Keep right padding out of the backward recurrence.
+            packed = pack_padded_sequence(inputs, lengths, enforce_sorted=False)
+            encoded, _ = self.lstm(packed)
+            outputs, _ = pad_packed_sequence(encoded, total_length=inputs.shape[0])
+        return self.dropout(outputs)
+
+
 class CNNBiGRUEncoder(nn.Module):
     """A hybrid CNN + BiGRU temporal encoder for inputs of shape
     (T, N, num_features). Uses TDSConv2dBlocks for local temporal feature

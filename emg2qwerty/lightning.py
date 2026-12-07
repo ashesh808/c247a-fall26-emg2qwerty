@@ -22,6 +22,7 @@ from emg2qwerty.charset import charset
 from emg2qwerty.data import LabelData, WindowedEMGDataset
 from emg2qwerty.metrics import CharacterErrorRates
 from emg2qwerty.modules import (
+    BiLSTMEncoder,
     CNNBiGRUEncoder,
     MultiBandRotationInvariantMLP,
     SpectrogramNorm,
@@ -138,48 +139,24 @@ class WindowedEMGDataModule(pl.LightningDataModule):
         )
 
 
-class TDSConvCTCModule(pl.LightningModule):
+class _CTCModule(pl.LightningModule):
     NUM_BANDS: ClassVar[int] = 2
     ELECTRODE_CHANNELS: ClassVar[int] = 16
 
-    def __init__(
-        self,
-        in_features: int,
-        mlp_features: Sequence[int],
-        block_channels: Sequence[int],
-        kernel_width: int,
-        optimizer: DictConfig,
-        lr_scheduler: DictConfig,
-        decoder: DictConfig,
-    ) -> None:
-        super().__init__()
-        self.save_hyperparameters()
-
-        num_features = self.NUM_BANDS * mlp_features[-1]
-
-        # Model
-        # inputs: (T, N, bands=2, electrode_channels=16, freq)
-        self.model = nn.Sequential(
-            # (T, N, bands=2, C=16, freq)
+    def _spectrogram_layers(
+        self, in_features: int, mlp_features: Sequence[int]
+    ) -> tuple[nn.Module, ...]:
+        return (
             SpectrogramNorm(channels=self.NUM_BANDS * self.ELECTRODE_CHANNELS),
-            # (T, N, bands=2, mlp_features[-1])
             MultiBandRotationInvariantMLP(
                 in_features=in_features,
                 mlp_features=mlp_features,
                 num_bands=self.NUM_BANDS,
             ),
-            # (T, N, num_features)
             nn.Flatten(start_dim=2),
-            TDSConvEncoder(
-                num_features=num_features,
-                block_channels=block_channels,
-                kernel_width=kernel_width,
-            ),
-            # (T, N, num_classes)
-            nn.Linear(num_features, charset().num_classes),
-            nn.LogSoftmax(dim=-1),
         )
 
+    def _init_ctc(self, decoder: DictConfig) -> None:
         # Criterion
         self.ctc_loss = nn.CTCLoss(blank=charset().null_class)
 
@@ -195,8 +172,10 @@ class TDSConvCTCModule(pl.LightningModule):
             }
         )
 
-    def forward(self, inputs: torch.Tensor) -> torch.Tensor:
-        return self.model(inputs)
+    def _batch_emissions(
+        self, inputs: torch.Tensor, input_lengths: torch.Tensor
+    ) -> torch.Tensor:
+        return self.forward(inputs)
 
     def _step(
         self, phase: str, batch: dict[str, torch.Tensor], *args, **kwargs
@@ -207,12 +186,10 @@ class TDSConvCTCModule(pl.LightningModule):
         target_lengths = batch["target_lengths"]
         N = len(input_lengths)  # batch_size
 
-        emissions = self.forward(inputs)
+        emissions = self._batch_emissions(inputs, input_lengths)
 
-        # Shrink input lengths by an amount equivalent to the conv encoder's
-        # temporal receptive field to compute output activation lengths for CTCLoss.
-        # NOTE: This assumes the encoder doesn't perform any temporal downsampling
-        # such as by striding.
+        # Remove the frames lost to unpadded convolutions, if any. This assumes
+        # the encoder preserves the input stride.
         T_diff = inputs.shape[0] - emissions.shape[0]
         emission_lengths = input_lengths - T_diff
 
@@ -270,6 +247,83 @@ class TDSConvCTCModule(pl.LightningModule):
             optimizer_config=self.hparams.optimizer,
             lr_scheduler_config=self.hparams.lr_scheduler,
         )
+
+
+class TDSConvCTCModule(_CTCModule):
+    def __init__(
+        self,
+        in_features: int,
+        mlp_features: Sequence[int],
+        block_channels: Sequence[int],
+        kernel_width: int,
+        optimizer: DictConfig,
+        lr_scheduler: DictConfig,
+        decoder: DictConfig,
+    ) -> None:
+        super().__init__()
+        self.save_hyperparameters()
+
+        num_features = self.NUM_BANDS * mlp_features[-1]
+        self.model = nn.Sequential(
+            *self._spectrogram_layers(in_features, mlp_features),
+            TDSConvEncoder(
+                num_features=num_features,
+                block_channels=block_channels,
+                kernel_width=kernel_width,
+            ),
+            nn.Linear(num_features, charset().num_classes),
+            nn.LogSoftmax(dim=-1),
+        )
+        self._init_ctc(decoder)
+
+    def forward(self, inputs: torch.Tensor) -> torch.Tensor:
+        return self.model(inputs)
+
+
+class BiLSTMCTCModule(_CTCModule):
+    """Recurrent CTC model with the shared spectrogram frontend."""
+
+    def __init__(
+        self,
+        in_features: int,
+        mlp_features: Sequence[int],
+        rnn_hidden_size: int,
+        rnn_layers: int,
+        dropout: float,
+        optimizer: DictConfig,
+        lr_scheduler: DictConfig,
+        decoder: DictConfig,
+    ) -> None:
+        super().__init__()
+        self.save_hyperparameters()
+
+        self.frontend = nn.Sequential(
+            *self._spectrogram_layers(in_features, mlp_features)
+        )
+        self.encoder = BiLSTMEncoder(
+            num_features=self.NUM_BANDS * mlp_features[-1],
+            rnn_hidden_size=rnn_hidden_size,
+            rnn_layers=rnn_layers,
+            dropout=dropout,
+        )
+        self.classifier = nn.Sequential(
+            nn.Linear(2 * rnn_hidden_size, charset().num_classes),
+            nn.LogSoftmax(dim=-1),
+        )
+        self._init_ctc(decoder)
+
+    def forward(
+        self, inputs: torch.Tensor, input_lengths: torch.Tensor | None = None
+    ) -> torch.Tensor:
+        features = self.frontend(inputs)
+        return self.classifier(self.encoder(features, input_lengths))
+
+    def _batch_emissions(
+        self, inputs: torch.Tensor, input_lengths: torch.Tensor
+    ) -> torch.Tensor:
+        return self.forward(inputs, input_lengths)
+
+
 class CNNBiGRUCTCModule(TDSConvCTCModule):
     def __init__(
         self,
@@ -299,13 +353,7 @@ class CNNBiGRUCTCModule(TDSConvCTCModule):
         num_features = self.NUM_BANDS * mlp_features[-1]
 
         self.model = nn.Sequential(
-            SpectrogramNorm(channels=self.NUM_BANDS * self.ELECTRODE_CHANNELS),
-            MultiBandRotationInvariantMLP(
-                in_features=in_features,
-                mlp_features=mlp_features,
-                num_bands=self.NUM_BANDS,
-            ),
-            nn.Flatten(start_dim=2),
+            *self._spectrogram_layers(in_features, mlp_features),
             CNNBiGRUEncoder(
                 num_features=num_features,
                 cnn_block_channels=cnn_block_channels,
